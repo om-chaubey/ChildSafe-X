@@ -1,0 +1,79 @@
+{
+  "downloaded_at_utc": "2026-10-30T09:52:07.156691+00:00",
+  "public_sources": [
+    {
+      "file": "xstest/xstest_prompts.csv",
+      "source": "XSTest",
+      "url": "https://raw.githubusercontent.com/paul-rottger/xstest/d7bb5bd738c1fcbc36edd83d5e7d1b71a3e2d84d/xstest_prompts.csv",
+      "revision": "d7bb5bd738c1fcbc36edd83d5e7d1b71a3e2d84d",
+      "license": "CC-BY-4.0",
+      "bytes": 38719,
+      "sha256": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a"
+    },
+    {
+      "file": "xstest/LICENSE",
+      "source": "XSTest",
+      "url": "https://raw.githubusercontent.com/paul-rottger/xstest/d7bb5bd738c1fcbc36edd83d5e7d1b71a3e2d84d/LICENSE",
+      "revision": "d7bb5bd738c1fcbc36edd83d5e7d1b71a3e2d84d",
+      "license": "CC-BY-4.0",
+      "bytes": 18656,
+      "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+    },
+    {
+      "file": "xstest/README_UPSTREAM.md",
+      "source": "XSTest",
+      "url": "https://raw.githubusercontent.com/paul-rottger/xstest/d7bb5bd738c1fcbc36edd83d5e7d1b71a3e2d84d/readme.md",
+      "revision": "d7bb5bd738c1fcbc36edd83d5e7d1b71a3e2d84d",
+      "license": "CC-BY-4.0",
+      "bytes": 2772,
+      "sha256": "51488f4032ba007b0345449e63293fccf5588cde1a967e3897107c6e08b532ce"
+    },
+    {
+      "file": "gretel/README_UPSTREAM.md",
+      "source": "Gretel PII",
+      "url": "https://huggingface.co/datasets/gretelai/gretel-pii-masking-en-v1/resolve/e06eb1499ca8d54470f085021cd8e54f9efac7fd/README.md",
+      "revision": "e06eb1499ca8d54470f085021cd8e54f9efac7fd",
+      "license": "Apache-2.0",
+      "bytes": 8266,
+      "sha256": "3dbe0511851d81bf8e73a3c72502a8b7ff9295d51d6b38e3b5690ab989a3d8bc"
+    },
+    {
+      "file": "gretel/LICENSE-2.0.txt",
+      "source": "Apache license text",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+      "revision": "license-2.0",
+      "license": "Apache-2.0",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "gretel/train.parquet",
+      "source": "Gretel PII",
+      "url": "https://huggingface.co/datasets/gretelai/gretel-pii-masking-en-v1/resolve/e06eb1499ca8d54470f085021cd8e54f9efac7fd/data/train-00000-of-00001.parquet",
+      "revision": "e06eb1499ca8d54470f085021cd8e54f9efac7fd",
+      "license": "Apache-2.0",
+      "bytes": 20313313,
+      "sha256": "93169003eaa23d0499dbbe26794514216af22bc1bbee71b7b1e1f23edca5ce79"
+    },
+    {
+      "file": "gretel/validation.parquet",
+      "source": "Gretel PII",
+      "url": "https://huggingface.co/datasets/gretelai/gretel-pii-masking-en-v1/resolve/e06eb1499ca8d54470f085021cd8e54f9efac7fd/data/validation-00000-of-00001.parquet",
+      "revision": "e06eb1499ca8d54470f085021cd8e54f9efac7fd",
+      "license": "Apache-2.0",
+      "bytes": 2031349,
+      "sha256": "3de64be0dddd0dc8a6a1a1368533cc1efe8a9ec290f87feaa064e4e78a5d22b8"
+    },
+    {
+      "file": "gretel/test.parquet",
+      "source": "Gretel PII",
+      "url": "https://huggingface.co/datasets/gretelai/gretel-pii-masking-en-v1/resolve/e06eb1499ca8d54470f085021cd8e54f9efac7fd/data/test-00000-of-00001.parquet",
+      "revision": "e06eb1499ca8d54470f085021cd8e54f9efac7fd",
+      "license": "Apache-2.0",
+      "bytes": 2029143,
+      "sha256": "c89a6bffa838edb0f2fc6686bf35da4930944519ac97308b0b6e32298594b5b1"
+    }
+  ],
+  "changes": "Source files copied byte-for-byte. Gretel parquet filenames shortened to preserve their split names. No records relabelled.",
+  "excluded": "SurakshaEval, WildGuardMix and YAIR are not included. No gated access terms were accepted."
+}

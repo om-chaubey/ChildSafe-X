@@ -1,0 +1,2345 @@
+{
+  "model": "childsafe-school-en-perceptron-v1",
+  "weights": {
+    "at-start=False": {
+      "B-LOCATION": -5.7013,
+      "B-PERSON": -4.8099,
+      "I-LOCATION": 3.8762,
+      "I-PERSON": 6.5664,
+      "O": 0.0687
+    },
+    "at-start=True": {
+      "B-LOCATION": -0.9692,
+      "B-PERSON": -0.9253,
+      "O": 1.8945
+    },
+    "bias": {
+      "B-LOCATION": -6.6705,
+      "B-PERSON": -5.7352,
+      "I-LOCATION": 3.8762,
+      "I-PERSON": 6.5664,
+      "O": 1.9632
+    },
+    "left-and-shape=,:title": {
+      "B-LOCATION": -0.9985,
+      "B-PERSON": 1.9974,
+      "I-LOCATION": -0.9989
+    },
+    "left-and-shape=<start>:title": {
+      "B-LOCATION": -0.9692,
+      "B-PERSON": -0.9253,
+      "O": 1.8945
+    },
+    "left-and-shape=a:title": {
+      "B-PERSON": -0.9627,
+      "O": 0.9627
+    },
+    "left-and-shape=about:title": {
+      "B-LOCATION": -0.9563,
+      "B-PERSON": -1.8742,
+      "O": 2.8305
+    },
+    "left-and-shape=anaya:title": {
+      "I-LOCATION": -0.9944,
+      "I-PERSON": 1.991,
+      "O": -0.9965
+    },
+    "left-and-shape=and:title": {
+      "B-LOCATION": -0.9918,
+      "B-PERSON": -0.9956,
+      "O": 1.9873
+    },
+    "left-and-shape=ask:title": {
+      "B-PERSON": 0.936,
+      "O": -0.936
+    },
+    "left-and-shape=at:title": {
+      "B-LOCATION": 2.9055,
+      "B-PERSON": -0.9294,
+      "O": -1.9761
+    },
+    "left-and-shape=calculate:title": {
+      "B-LOCATION": -0.8299,
+      "B-PERSON": -1.8104,
+      "O": 2.6403
+    },
+    "left-and-shape=called:title": {
+      "B-LOCATION": -1.9807,
+      "B-PERSON": 1.0525,
+      "O": 0.9282
+    },
+    "left-and-shape=classmate:title": {
+      "B-LOCATION": -0.9997,
+      "B-PERSON": 1.9987,
+      "O": -0.9991
+    },
+    "left-and-shape=cousin:title": {
+      "B-LOCATION": -0.9944,
+      "B-PERSON": 0.9944
+    },
+    "left-and-shape=das:lower": {
+      "I-PERSON": -0.9071,
+      "O": 0.9071
+    },
+    "left-and-shape=diya:title": {
+      "B-PERSON": -1.983,
+      "I-LOCATION": -0.9262,
+      "I-PERSON": 2.9092
+    },
+    "left-and-shape=does:title": {
+      "B-LOCATION": -0.9601,
+      "O": 0.9601
+    },
+    "left-and-shape=explain:title": {
+      "I-PERSON": -1.8837,
+      "O": 1.8837
+    },
+    "left-and-shape=explored:title": {
+      "B-PERSON": -0.9992,
+      "O": 0.9992
+    },
+    "left-and-shape=for:title": {
+      "B-LOCATION": 1.9682,
+      "B-PERSON": -1.9703,
+      "O": 0.0021
+    },
+    "left-and-shape=from:title": {
+      "B-LOCATION": 4.7836,
+      "B-PERSON": -1.9896,
+      "O": -2.794
+    },
+    "left-and-shape=gardens:lower": {
+      "I-LOCATION": -0.9506,
+      "O": 0.9506
+    },
+    "left-and-shape=greater:title": {
+      "B-PERSON": -0.9964,
+      "I-LOCATION": 4.7038,
+      "I-PERSON": -1.8283,
+      "O": -1.8791
+    },
+    "left-and-shape=hired:title": {
+      "B-LOCATION": -1.9784,
+      "B-PERSON": 1.9784
+    },
+    "left-and-shape=in:title": {
+      "B-LOCATION": 3.4945,
+      "B-PERSON": -1.999,
+      "I-LOCATION": -0.978,
+      "I-PERSON": -0.999,
+      "O": 0.4816
+    },
+    "left-and-shape=indian:title": {
+      "B-PERSON": -0.8443,
+      "I-PERSON": -0.7661,
+      "O": 1.6104
+    },
+    "left-and-shape=invited:title": {
+      "B-PERSON": 1.9424,
+      "O": -1.9424
+    },
+    "left-and-shape=is:title": {
+      "B-LOCATION": -1.9748,
+      "B-PERSON": 2.9581,
+      "O": -0.9834
+    },
+    "left-and-shape=ishaan:title": {
+      "B-PERSON": -0.9903,
+      "I-LOCATION": -2.7721,
+      "I-PERSON": 4.7615,
+      "O": -0.9991
+    },
+    "left-and-shape=iyer:lower": {
+      "I-PERSON": -0.9902,
+      "O": 0.9902
+    },
+    "left-and-shape=kabir:other": {
+      "I-PERSON": -0.9951,
+      "O": 0.9951
+    },
+    "left-and-shape=kabir:title": {
+      "B-PERSON": -0.9638,
+      "I-LOCATION": -1.6643,
+      "I-PERSON": 2.6282
+    },
+    "left-and-shape=kapoor:lower": {
+      "I-PERSON": -0.9999,
+      "O": 0.9999
+    },
+    "left-and-shape=know:title": {
+      "B-LOCATION": -0.7765,
+      "B-PERSON": 0.7765
+    },
+    "left-and-shape=lake:other": {
+      "I-LOCATION": -0.8246,
+      "O": 0.8246
+    },
+    "left-and-shape=lake:title": {
+      "B-LOCATION": -2.8628,
+      "I-LOCATION": 4.7565,
+      "I-PERSON": -0.9294,
+      "O": -0.9643
+    },
+    "left-and-shape=lives:lower": {
+      "B-PERSON": -0.999,
+      "O": 0.999
+    },
+    "left-and-shape=malik:lower": {
+      "I-PERSON": -0.9993,
+      "O": 0.9993
+    },
+    "left-and-shape=met:title": {
+      "B-LOCATION": -0.8549,
+      "B-PERSON": 0.8549
+    },
+    "left-and-shape=mira:title": {
+      "B-PERSON": -0.9664,
+      "I-LOCATION": -0.936,
+      "I-PERSON": 2.8922,
+      "O": -0.9897
+    },
+    "left-and-shape=mumbai:lower": {
+      "B-LOCATION": -0.9998,
+      "I-LOCATION": -0.9824,
+      "O": 1.9822
+    },
+    "left-and-shape=navi:title": {
+      "B-LOCATION": -0.9377,
+      "I-LOCATION": 4.7942,
+      "I-PERSON": -0.999,
+      "O": -2.8575
+    },
+    "left-and-shape=near:title": {
+      "B-LOCATION": 3.7423,
+      "B-PERSON": -1.9868,
+      "O": -1.7556
+    },
+    "left-and-shape=new:title": {
+      "B-LOCATION": -0.9797,
+      "I-LOCATION": 4.6683,
+      "I-PERSON": -1.9771,
+      "O": -1.7115
+    },
+    "left-and-shape=nikhil:title": {
+      "B-PERSON": -0.9999,
+      "I-PERSON": 1.7649,
+      "O": -0.765
+    },
+    "left-and-shape=north:title": {
+      "B-LOCATION": -0.9968,
+      "I-LOCATION": 3.8265,
+      "I-PERSON": -1.8358,
+      "O": -0.9939
+    },
+    "left-and-shape=on:title": {
+      "B-LOCATION": -3.9366,
+      "B-PERSON": -1.9561,
+      "I-LOCATION": -0.9887,
+      "O": 6.8814
+    },
+    "left-and-shape=patel:other": {
+      "I-PERSON": -0.9635,
+      "O": 0.9635
+    },
+    "left-and-shape=physics:title": {
+      "I-PERSON": -0.9626,
+      "O": 0.9626
+    },
+    "left-and-shape=raman:title": {
+      "I-LOCATION": -0.9074,
+      "I-PERSON": 2.7433,
+      "O": -1.8359
+    },
+    "left-and-shape=reached:title": {
+      "B-LOCATION": 3.4999,
+      "B-PERSON": -0.6064,
+      "O": -2.8934
+    },
+    "left-and-shape=rohan:title": {
+      "B-PERSON": -1.8577,
+      "I-LOCATION": -1.9953,
+      "I-PERSON": 4.7866,
+      "O": -0.9337
+    },
+    "left-and-shape=salt:title": {
+      "B-LOCATION": -0.8255,
+      "I-LOCATION": 3.5621,
+      "I-PERSON": -1.9823,
+      "O": -0.7542
+    },
+    "left-and-shape=sang:other": {
+      "B-PERSON": -0.9999,
+      "O": 0.9999
+    },
+    "left-and-shape=saw:title": {
+      "B-LOCATION": -0.9957,
+      "B-PERSON": 1.9929,
+      "O": -0.9972
+    },
+    "left-and-shape=science:title": {
+      "I-LOCATION": -0.9128,
+      "I-PERSON": -0.9281,
+      "O": 1.8409
+    },
+    "left-and-shape=shared:lower": {
+      "B-PERSON": -0.9929,
+      "O": 0.9929
+    },
+    "left-and-shape=sound:title": {
+      "B-LOCATION": -0.98,
+      "O": 0.98
+    },
+    "left-and-shape=sports:title": {
+      "I-LOCATION": -0.9941,
+      "O": 0.9941
+    },
+    "left-and-shape=study:title": {
+      "B-PERSON": -0.9241,
+      "O": 0.9241
+    },
+    "left-and-shape=surat:other": {
+      "I-LOCATION": -0.9989,
+      "O": 0.9989
+    },
+    "left-and-shape=tara:title": {
+      "I-LOCATION": -0.8432,
+      "I-PERSON": 2.8274,
+      "O": -1.9841
+    },
+    "left-and-shape=teacher:title": {
+      "B-LOCATION": -0.9822,
+      "B-PERSON": 1.932,
+      "O": -0.9499
+    },
+    "left-and-shape=the:title": {
+      "B-LOCATION": -1.9052,
+      "B-PERSON": -1.7144,
+      "O": 3.6196
+    },
+    "left-and-shape=to:title": {
+      "B-LOCATION": 2.716,
+      "B-PERSON": 0.611,
+      "O": -3.327
+    },
+    "left-and-shape=verma:other": {
+      "I-PERSON": -0.7804,
+      "O": 0.7804
+    },
+    "left-and-shape=visit:title": {
+      "B-LOCATION": 2.79,
+      "B-PERSON": -0.9896,
+      "O": -1.8004
+    },
+    "left-and-shape=visited:title": {
+      "B-LOCATION": 2.9128,
+      "B-PERSON": -0.9958,
+      "O": -1.917
+    },
+    "left-and-shape=water:title": {
+      "I-LOCATION": -0.9923,
+      "I-PERSON": -0.9364,
+      "O": 1.9287
+    },
+    "left-and-shape=welcome:title": {
+      "B-LOCATION": -0.9302,
+      "B-PERSON": 1.8582,
+      "O": -0.9281
+    },
+    "left-and-shape=while:title": {
+      "B-LOCATION": -0.9647,
+      "B-PERSON": 1.9647,
+      "O": -0.9999
+    },
+    "left-and-shape=with:title": {
+      "B-LOCATION": -1.9213,
+      "B-PERSON": 2.8585,
+      "O": -0.9372
+    },
+    "left-and-shape=yesterday:title": {
+      "B-PERSON": 4.7741,
+      "I-LOCATION": -0.7995,
+      "I-PERSON": -0.9907,
+      "O": -2.9839
+    },
+    "left-and-shape=zoya:title": {
+      "B-PERSON": -0.9936,
+      "I-LOCATION": -0.9753,
+      "I-PERSON": 2.9163,
+      "O": -0.9475
+    },
+    "left-shape=lower": {
+      "B-LOCATION": 2.9176,
+      "B-PERSON": -0.986,
+      "I-PERSON": -0.999,
+      "O": -0.9326
+    },
+    "left-shape=other": {
+      "B-LOCATION": -0.9985,
+      "B-PERSON": 1.9974,
+      "I-LOCATION": -0.9989
+    },
+    "left-shape=title": {
+      "B-LOCATION": -7.6204,
+      "B-PERSON": -5.8214,
+      "I-LOCATION": 4.8751,
+      "I-PERSON": 7.5654,
+      "O": 1.0013
+    },
+    "left-shape=upper": {
+      "B-LOCATION": -0.9692,
+      "B-PERSON": -0.9253,
+      "O": 1.8945
+    },
+    "left=,": {
+      "B-LOCATION": -0.9985,
+      "B-PERSON": 1.9974,
+      "I-LOCATION": -0.9989
+    },
+    "left=<start>": {
+      "B-LOCATION": -0.9692,
+      "B-PERSON": -0.9253,
+      "O": 1.8945
+    },
+    "left=a": {
+      "B-PERSON": -0.9627,
+      "O": 0.9627
+    },
+    "left=about": {
+      "B-LOCATION": -0.9563,
+      "B-PERSON": -1.8742,
+      "O": 2.8305
+    },
+    "left=anaya": {
+      "I-LOCATION": -0.9944,
+      "I-PERSON": 1.991,
+      "O": -0.9965
+    },
+    "left=and": {
+      "B-LOCATION": -0.9918,
+      "B-PERSON": -0.9956,
+      "O": 1.9873
+    },
+    "left=ask": {
+      "B-PERSON": 0.936,
+      "O": -0.936
+    },
+    "left=at": {
+      "B-LOCATION": 2.9055,
+      "B-PERSON": -0.9294,
+      "O": -1.9761
+    },
+    "left=calculate": {
+      "B-LOCATION": -0.8299,
+      "B-PERSON": -1.8104,
+      "O": 2.6403
+    },
+    "left=called": {
+      "B-LOCATION": -1.9807,
+      "B-PERSON": 1.0525,
+      "O": 0.9282
+    },
+    "left=classmate": {
+      "B-LOCATION": -0.9997,
+      "B-PERSON": 1.9987,
+      "O": -0.9991
+    },
+    "left=cousin": {
+      "B-LOCATION": -0.9944,
+      "B-PERSON": 0.9944
+    },
+    "left=das": {
+      "I-PERSON": -0.9071,
+      "O": 0.9071
+    },
+    "left=diya": {
+      "B-PERSON": -1.983,
+      "I-LOCATION": -0.9262,
+      "I-PERSON": 2.9092
+    },
+    "left=does": {
+      "B-LOCATION": -0.9601,
+      "O": 0.9601
+    },
+    "left=explain": {
+      "I-PERSON": -1.8837,
+      "O": 1.8837
+    },
+    "left=explored": {
+      "B-PERSON": -0.9992,
+      "O": 0.9992
+    },
+    "left=for": {
+      "B-LOCATION": 1.9682,
+      "B-PERSON": -1.9703,
+      "O": 0.0021
+    },
+    "left=from": {
+      "B-LOCATION": 4.7836,
+      "B-PERSON": -1.9896,
+      "O": -2.794
+    },
+    "left=gardens": {
+      "I-LOCATION": -0.9506,
+      "O": 0.9506
+    },
+    "left=greater": {
+      "B-PERSON": -0.9964,
+      "I-LOCATION": 4.7038,
+      "I-PERSON": -1.8283,
+      "O": -1.8791
+    },
+    "left=hired": {
+      "B-LOCATION": -1.9784,
+      "B-PERSON": 1.9784
+    },
+    "left=in": {
+      "B-LOCATION": 3.4945,
+      "B-PERSON": -1.999,
+      "I-LOCATION": -0.978,
+      "I-PERSON": -0.999,
+      "O": 0.4816
+    },
+    "left=indian": {
+      "B-PERSON": -0.8443,
+      "I-PERSON": -0.7661,
+      "O": 1.6104
+    },
+    "left=invited": {
+      "B-PERSON": 1.9424,
+      "O": -1.9424
+    },
+    "left=is": {
+      "B-LOCATION": -1.9748,
+      "B-PERSON": 2.9581,
+      "O": -0.9834
+    },
+    "left=ishaan": {
+      "B-PERSON": -0.9903,
+      "I-LOCATION": -2.7721,
+      "I-PERSON": 4.7615,
+      "O": -0.9991
+    },
+    "left=iyer": {
+      "I-PERSON": -0.9902,
+      "O": 0.9902
+    },
+    "left=kabir": {
+      "B-PERSON": -0.9638,
+      "I-LOCATION": -1.6643,
+      "I-PERSON": 1.633,
+      "O": 0.9951
+    },
+    "left=kapoor": {
+      "I-PERSON": -0.9999,
+      "O": 0.9999
+    },
+    "left=know": {
+      "B-LOCATION": -0.7765,
+      "B-PERSON": 0.7765
+    },
+    "left=lake": {
+      "B-LOCATION": -2.8628,
+      "I-LOCATION": 3.9319,
+      "I-PERSON": -0.9294,
+      "O": -0.1397
+    },
+    "left=lives": {
+      "B-PERSON": -0.999,
+      "O": 0.999
+    },
+    "left=malik": {
+      "I-PERSON": -0.9993,
+      "O": 0.9993
+    },
+    "left=met": {
+      "B-LOCATION": -0.8549,
+      "B-PERSON": 0.8549
+    },
+    "left=mira": {
+      "B-PERSON": -0.9664,
+      "I-LOCATION": -0.936,
+      "I-PERSON": 2.8922,
+      "O": -0.9897
+    },
+    "left=mumbai": {
+      "B-LOCATION": -0.9998,
+      "I-LOCATION": -0.9824,
+      "O": 1.9822
+    },
+    "left=navi": {
+      "B-LOCATION": -0.9377,
+      "I-LOCATION": 4.7942,
+      "I-PERSON": -0.999,
+      "O": -2.8575
+    },
+    "left=near": {
+      "B-LOCATION": 3.7423,
+      "B-PERSON": -1.9868,
+      "O": -1.7556
+    },
+    "left=new": {
+      "B-LOCATION": -0.9797,
+      "I-LOCATION": 4.6683,
+      "I-PERSON": -1.9771,
+      "O": -1.7115
+    },
+    "left=nikhil": {
+      "B-PERSON": -0.9999,
+      "I-PERSON": 1.7649,
+      "O": -0.765
+    },
+    "left=north": {
+      "B-LOCATION": -0.9968,
+      "I-LOCATION": 3.8265,
+      "I-PERSON": -1.8358,
+      "O": -0.9939
+    },
+    "left=on": {
+      "B-LOCATION": -3.9366,
+      "B-PERSON": -1.9561,
+      "I-LOCATION": -0.9887,
+      "O": 6.8814
+    },
+    "left=patel": {
+      "I-PERSON": -0.9635,
+      "O": 0.9635
+    },
+    "left=physics": {
+      "I-PERSON": -0.9626,
+      "O": 0.9626
+    },
+    "left=raman": {
+      "I-LOCATION": -0.9074,
+      "I-PERSON": 2.7433,
+      "O": -1.8359
+    },
+    "left=reached": {
+      "B-LOCATION": 3.4999,
+      "B-PERSON": -0.6064,
+      "O": -2.8934
+    },
+    "left=rohan": {
+      "B-PERSON": -1.8577,
+      "I-LOCATION": -1.9953,
+      "I-PERSON": 4.7866,
+      "O": -0.9337
+    },
+    "left=salt": {
+      "B-LOCATION": -0.8255,
+      "I-LOCATION": 3.5621,
+      "I-PERSON": -1.9823,
+      "O": -0.7542
+    },
+    "left=sang": {
+      "B-PERSON": -0.9999,
+      "O": 0.9999
+    },
+    "left=saw": {
+      "B-LOCATION": -0.9957,
+      "B-PERSON": 1.9929,
+      "O": -0.9972
+    },
+    "left=science": {
+      "I-LOCATION": -0.9128,
+      "I-PERSON": -0.9281,
+      "O": 1.8409
+    },
+    "left=shared": {
+      "B-PERSON": -0.9929,
+      "O": 0.9929
+    },
+    "left=sound": {
+      "B-LOCATION": -0.98,
+      "O": 0.98
+    },
+    "left=sports": {
+      "I-LOCATION": -0.9941,
+      "O": 0.9941
+    },
+    "left=study": {
+      "B-PERSON": -0.9241,
+      "O": 0.9241
+    },
+    "left=surat": {
+      "I-LOCATION": -0.9989,
+      "O": 0.9989
+    },
+    "left=tara": {
+      "I-LOCATION": -0.8432,
+      "I-PERSON": 2.8274,
+      "O": -1.9841
+    },
+    "left=teacher": {
+      "B-LOCATION": -0.9822,
+      "B-PERSON": 1.932,
+      "O": -0.9499
+    },
+    "left=the": {
+      "B-LOCATION": -1.9052,
+      "B-PERSON": -1.7144,
+      "O": 3.6196
+    },
+    "left=to": {
+      "B-LOCATION": 2.716,
+      "B-PERSON": 0.611,
+      "O": -3.327
+    },
+    "left=verma": {
+      "I-PERSON": -0.7804,
+      "O": 0.7804
+    },
+    "left=visit": {
+      "B-LOCATION": 2.79,
+      "B-PERSON": -0.9896,
+      "O": -1.8004
+    },
+    "left=visited": {
+      "B-LOCATION": 2.9128,
+      "B-PERSON": -0.9958,
+      "O": -1.917
+    },
+    "left=water": {
+      "I-LOCATION": -0.9923,
+      "I-PERSON": -0.9364,
+      "O": 1.9287
+    },
+    "left=welcome": {
+      "B-LOCATION": -0.9302,
+      "B-PERSON": 1.8582,
+      "O": -0.9281
+    },
+    "left=while": {
+      "B-LOCATION": -0.9647,
+      "B-PERSON": 1.9647,
+      "O": -0.9999
+    },
+    "left=with": {
+      "B-LOCATION": -1.9213,
+      "B-PERSON": 2.8585,
+      "O": -0.9372
+    },
+    "left=yesterday": {
+      "B-PERSON": 4.7741,
+      "I-LOCATION": -0.7995,
+      "I-PERSON": -0.9907,
+      "O": -2.9839
+    },
+    "left=zoya": {
+      "B-PERSON": -0.9936,
+      "I-LOCATION": -0.9753,
+      "I-PERSON": 2.9163,
+      "O": -0.9475
+    },
+    "prev-and-next-shape=B-LOCATION:lower": {
+      "B-PERSON": -0.9964,
+      "I-LOCATION": -4.8095,
+      "I-PERSON": 5.8055,
+      "O": 0.0004
+    },
+    "prev-and-next-shape=B-LOCATION:other": {
+      "B-LOCATION": 0.978,
+      "B-PERSON": 0.9997,
+      "I-LOCATION": -6.6566,
+      "I-PERSON": 6.399,
+      "O": -1.7202
+    },
+    "prev-and-next-shape=B-LOCATION:title": {
+      "B-PERSON": 0.7995,
+      "I-LOCATION": -1.7984,
+      "O": 0.9989
+    },
+    "prev-and-next-shape=B-PERSON:lower": {
+      "B-PERSON": 0.9907,
+      "I-LOCATION": 6.7345,
+      "I-PERSON": -9.6108,
+      "O": 1.8856
+    },
+    "prev-and-next-shape=B-PERSON:other": {
+      "B-LOCATION": -0.9974,
+      "I-LOCATION": 2.8183,
+      "I-PERSON": -3.561,
+      "O": 1.7402
+    },
+    "prev-and-next-shape=B-PERSON:title": {
+      "B-LOCATION": 0.999,
+      "B-PERSON": 0.9915,
+      "I-PERSON": -1.9918,
+      "O": 0.0013
+    },
+    "prev-and-next-shape=I-LOCATION:lower": {
+      "B-PERSON": 0.9989,
+      "I-LOCATION": -2.7808,
+      "I-PERSON": 0.7995,
+      "O": 0.9824
+    },
+    "prev-and-next-shape=I-LOCATION:other": {
+      "I-LOCATION": -0.9506,
+      "O": 0.9506
+    },
+    "prev-and-next-shape=I-LOCATION:upper": {
+      "I-LOCATION": -0.8246,
+      "O": 0.8246
+    },
+    "prev-and-next-shape=I-PERSON:lower": {
+      "I-PERSON": -2.6776,
+      "O": 2.6776
+    },
+    "prev-and-next-shape=I-PERSON:other": {
+      "I-LOCATION": 0.999,
+      "I-PERSON": -0.999
+    },
+    "prev-and-next-shape=I-PERSON:upper": {
+      "B-PERSON": -0.9999,
+      "I-PERSON": -0.9635,
+      "O": 1.9634
+    },
+    "prev-and-next-shape=O:lower": {
+      "B-LOCATION": -5.8275,
+      "B-PERSON": -7.5877,
+      "I-LOCATION": 7.385,
+      "I-PERSON": 13.3661,
+      "O": -7.336
+    },
+    "prev-and-next-shape=O:other": {
+      "B-LOCATION": -0.8533,
+      "B-PERSON": -1.0152,
+      "I-LOCATION": 3.76,
+      "O": -1.8915
+    },
+    "prev-and-next-shape=O:title": {
+      "B-LOCATION": -0.9694,
+      "B-PERSON": 0.0836,
+      "O": 0.8858
+    },
+    "prev-and-shape=B-LOCATION:other": {
+      "I-LOCATION": -0.9989,
+      "O": 0.9989
+    },
+    "prev-and-shape=B-LOCATION:title": {
+      "B-LOCATION": 0.978,
+      "B-PERSON": 0.8028,
+      "I-LOCATION": -12.2656,
+      "I-PERSON": 12.2045,
+      "O": -1.7198
+    },
+    "prev-and-shape=B-PERSON:lower": {
+      "I-PERSON": -1.9992,
+      "O": 1.9992
+    },
+    "prev-and-shape=B-PERSON:other": {
+      "I-PERSON": -0.9951,
+      "O": 0.9951
+    },
+    "prev-and-shape=B-PERSON:title": {
+      "B-LOCATION": 0.0016,
+      "B-PERSON": 1.9822,
+      "I-LOCATION": 9.5528,
+      "I-PERSON": -12.1693,
+      "O": 0.6327
+    },
+    "prev-and-shape=I-LOCATION:lower": {
+      "I-LOCATION": -1.933,
+      "O": 1.933
+    },
+    "prev-and-shape=I-LOCATION:other": {
+      "I-LOCATION": -0.8246,
+      "O": 0.8246
+    },
+    "prev-and-shape=I-LOCATION:title": {
+      "B-PERSON": 0.9989,
+      "I-LOCATION": -1.7984,
+      "I-PERSON": 0.7995
+    },
+    "prev-and-shape=I-PERSON:lower": {
+      "I-PERSON": -1.8973,
+      "O": 1.8973
+    },
+    "prev-and-shape=I-PERSON:other": {
+      "B-PERSON": -0.9999,
+      "I-PERSON": -1.7439,
+      "O": 2.7438
+    },
+    "prev-and-shape=I-PERSON:title": {
+      "I-LOCATION": 0.999,
+      "I-PERSON": -0.999
+    },
+    "prev-and-shape=O:lower": {
+      "B-LOCATION": -0.9998,
+      "B-PERSON": -1.992,
+      "O": 2.9917
+    },
+    "prev-and-shape=O:title": {
+      "B-LOCATION": -6.6504,
+      "B-PERSON": -6.5273,
+      "I-LOCATION": 11.145,
+      "I-PERSON": 13.3661,
+      "O": -11.3334
+    },
+    "previous=B-LOCATION": {
+      "B-LOCATION": 0.978,
+      "B-PERSON": 0.8028,
+      "I-LOCATION": -13.2646,
+      "I-PERSON": 12.2045,
+      "O": -0.7208
+    },
+    "previous=B-PERSON": {
+      "B-LOCATION": 0.0016,
+      "B-PERSON": 1.9822,
+      "I-LOCATION": 9.5528,
+      "I-PERSON": -15.1636,
+      "O": 3.6271
+    },
+    "previous=I-LOCATION": {
+      "B-PERSON": 0.9989,
+      "I-LOCATION": -4.556,
+      "I-PERSON": 0.7995,
+      "O": 2.7576
+    },
+    "previous=I-PERSON": {
+      "B-PERSON": -0.9999,
+      "I-LOCATION": 0.999,
+      "I-PERSON": -4.6402,
+      "O": 4.641
+    },
+    "previous=O": {
+      "B-LOCATION": -7.6502,
+      "B-PERSON": -8.5192,
+      "I-LOCATION": 11.145,
+      "I-PERSON": 13.3661,
+      "O": -8.3417
+    },
+    "right-and-shape=,:title": {
+      "B-LOCATION": 0.9619,
+      "I-LOCATION": -0.0138,
+      "O": -0.9481
+    },
+    "right-and-shape=.:lower": {
+      "I-LOCATION": -0.9506,
+      "I-PERSON": -0.9999,
+      "O": 1.9505
+    },
+    "right-and-shape=.:title": {
+      "B-LOCATION": -1.058,
+      "B-PERSON": -0.792,
+      "I-LOCATION": 1.9267,
+      "I-PERSON": 0.9777,
+      "O": -1.0544
+    },
+    "right-and-shape=<end>:other": {
+      "B-PERSON": -0.9999,
+      "I-LOCATION": -0.8246,
+      "I-PERSON": -0.9635,
+      "O": 2.788
+    },
+    "right-and-shape=?:title": {
+      "B-LOCATION": -0.7765,
+      "B-PERSON": 0.7765,
+      "I-LOCATION": -0.9923,
+      "I-PERSON": 1.8612,
+      "O": -0.8688
+    },
+    "right-and-shape=about:title": {
+      "B-PERSON": 0.936,
+      "O": -0.936
+    },
+    "right-and-shape=after:title": {
+      "B-PERSON": 0.9972,
+      "I-LOCATION": -0.9957,
+      "I-PERSON": 0.9957,
+      "O": -0.9972
+    },
+    "right-and-shape=and:title": {
+      "B-LOCATION": -1.7862,
+      "B-PERSON": 2.9312,
+      "I-PERSON": 0.0175,
+      "O": -1.1625
+    },
+    "right-and-shape=ask:title": {
+      "B-PERSON": -0.9878,
+      "O": 0.9878
+    },
+    "right-and-shape=attended:title": {
+      "B-LOCATION": -1.9807,
+      "B-PERSON": 1.9807
+    },
+    "right-and-shape=award:title": {
+      "B-PERSON": -0.9627,
+      "O": 0.9627
+    },
+    "right-and-shape=bose:title": {
+      "B-LOCATION": -0.7951,
+      "B-PERSON": 1.7862,
+      "O": -0.9911
+    },
+    "right-and-shape=by:title": {
+      "B-LOCATION": 0.9891,
+      "O": -0.9891
+    },
+    "right-and-shape=classmate:title": {
+      "B-PERSON": -0.9857,
+      "O": 0.9857
+    },
+    "right-and-shape=club:title": {
+      "B-PERSON": -0.9282,
+      "O": 0.9282
+    },
+    "right-and-shape=conservation:title": {
+      "B-PERSON": -0.9364,
+      "O": 0.9364
+    },
+    "right-and-shape=constitution:title": {
+      "B-PERSON": -0.7661,
+      "O": 0.7661
+    },
+    "right-and-shape=cycle:title": {
+      "B-LOCATION": -0.9924,
+      "O": 0.9924
+    },
+    "right-and-shape=das:title": {
+      "B-LOCATION": -0.9262,
+      "B-PERSON": 2.8376,
+      "O": -1.9114
+    },
+    "right-and-shape=day:title": {
+      "B-LOCATION": -0.9941,
+      "O": 0.9941
+    },
+    "right-and-shape=delhi:title": {
+      "B-LOCATION": 3.7569,
+      "B-PERSON": -1.9771,
+      "O": -1.7797
+    },
+    "right-and-shape=drew:title": {
+      "B-PERSON": 0.9499,
+      "I-LOCATION": -0.9821,
+      "I-PERSON": 0.9821,
+      "O": -0.9499
+    },
+    "right-and-shape=energy:title": {
+      "B-PERSON": -0.9992,
+      "I-PERSON": -0.9928,
+      "O": 1.992
+    },
+    "right-and-shape=friday:title": {
+      "B-PERSON": -1.9627,
+      "O": 1.9627
+    },
+    "right-and-shape=gardens:title": {
+      "B-LOCATION": 3.7923,
+      "B-PERSON": -0.9294,
+      "O": -2.8629
+    },
+    "right-and-shape=goa:title": {
+      "B-LOCATION": 3.8266,
+      "B-PERSON": -1.8359,
+      "O": -1.9907
+    },
+    "right-and-shape=good:title": {
+      "B-PERSON": -0.9935,
+      "O": 0.9935
+    },
+    "right-and-shape=have:title": {
+      "B-PERSON": -0.9359,
+      "O": 0.9359
+    },
+    "right-and-shape=helped:title": {
+      "B-PERSON": 0.9989,
+      "I-LOCATION": -0.9989
+    },
+    "right-and-shape=in:title": {
+      "B-LOCATION": -0.8549,
+      "B-PERSON": -0.0692,
+      "O": 0.9241
+    },
+    "right-and-shape=is:title": {
+      "B-LOCATION": 1.9242,
+      "B-PERSON": -1.9014,
+      "I-LOCATION": 5.4939,
+      "I-PERSON": -0.8513,
+      "O": -4.6653
+    },
+    "right-and-shape=ishaan:title": {
+      "B-LOCATION": -0.7995,
+      "O": 0.7995
+    },
+    "right-and-shape=iyer:title": {
+      "B-LOCATION": -1.9113,
+      "B-PERSON": 2.905,
+      "O": -0.9936
+    },
+    "right-and-shape=joined:other": {
+      "I-PERSON": -1.7755,
+      "O": 1.7755
+    },
+    "right-and-shape=kabir:lower": {
+      "B-LOCATION": -0.9998,
+      "O": 0.9998
+    },
+    "right-and-shape=kapoor:title": {
+      "B-LOCATION": -1.9901,
+      "B-PERSON": 3.9892,
+      "O": -1.999
+    },
+    "right-and-shape=key:title": {
+      "B-LOCATION": -0.9601,
+      "O": 0.9601
+    },
+    "right-and-shape=lake:title": {
+      "B-LOCATION": 1.9469,
+      "B-PERSON": -1.9823,
+      "O": 0.0355
+    },
+    "right-and-shape=last:title": {
+      "B-LOCATION": 0.9958,
+      "B-PERSON": -0.9958,
+      "I-LOCATION": 1.9169,
+      "O": -1.9169
+    },
+    "right-and-shape=left:title": {
+      "B-PERSON": -0.9222,
+      "O": 0.9222
+    },
+    "right-and-shape=letter:title": {
+      "B-LOCATION": -0.9999,
+      "O": 0.9999
+    },
+    "right-and-shape=library:title": {
+      "B-LOCATION": -0.9471,
+      "O": 0.9471
+    },
+    "right-and-shape=lives:title": {
+      "I-LOCATION": -0.9996,
+      "I-PERSON": 1.9987,
+      "O": -0.9991
+    },
+    "right-and-shape=malik:title": {
+      "B-LOCATION": -0.9997,
+      "B-PERSON": 2.9909,
+      "O": -1.9913
+    },
+    "right-and-shape=me:lower": {
+      "I-PERSON": -0.9071,
+      "O": 0.9071
+    },
+    "right-and-shape=met:title": {
+      "B-PERSON": 0.0389,
+      "I-LOCATION": -0.7995,
+      "I-PERSON": 1.7996,
+      "O": -1.039
+    },
+    "right-and-shape=mira:title": {
+      "B-PERSON": -0.8656,
+      "O": 0.8656
+    },
+    "right-and-shape=moved:title": {
+      "B-PERSON": 1.8701,
+      "I-LOCATION": -0.8432,
+      "I-PERSON": 2.8246,
+      "O": -3.8515
+    },
+    "right-and-shape=mumbai:title": {
+      "B-LOCATION": 2.8279,
+      "B-PERSON": -0.9998,
+      "I-PERSON": -0.999,
+      "O": -0.8291
+    },
+    "right-and-shape=museum:title": {
+      "B-LOCATION": -0.9128,
+      "O": 0.9128
+    },
+    "right-and-shape=my:lower": {
+      "I-PERSON": -0.9993,
+      "O": 0.9993
+    },
+    "right-and-shape=navi:lower": {
+      "B-PERSON": -0.999,
+      "O": 0.999
+    },
+    "right-and-shape=newton:title": {
+      "B-PERSON": -0.8909,
+      "O": 0.8909
+    },
+    "right-and-shape=next:title": {
+      "B-LOCATION": 0.8637,
+      "B-PERSON": -0.8637,
+      "I-LOCATION": 2.9579,
+      "I-PERSON": -1.9696,
+      "O": -0.9883
+    },
+    "right-and-shape=nikhil:other": {
+      "I-LOCATION": -0.9989,
+      "O": 0.9989
+    },
+    "right-and-shape=noida:title": {
+      "B-LOCATION": 3.7075,
+      "B-PERSON": -1.8284,
+      "O": -1.8791
+    },
+    "right-and-shape=notes:lower": {
+      "B-PERSON": -0.9929,
+      "O": 0.9929
+    },
+    "right-and-shape=on:title": {
+      "B-LOCATION": 1.1389,
+      "B-PERSON": -1.986,
+      "I-LOCATION": 2.7514,
+      "I-PERSON": -0.9294,
+      "O": -0.9748
+    },
+    "right-and-shape=our:title": {
+      "I-LOCATION": -0.9887,
+      "O": 0.9887
+    },
+    "right-and-shape=over:title": {
+      "B-PERSON": 0.9949,
+      "I-PERSON": 0.9475,
+      "O": -1.9423
+    },
+    "right-and-shape=parcel:title": {
+      "B-PERSON": -0.9892,
+      "O": 0.9892
+    },
+    "right-and-shape=patel:title": {
+      "B-LOCATION": -1.8979,
+      "B-PERSON": 2.8882,
+      "O": -0.9904
+    },
+    "right-and-shape=plan:title": {
+      "B-PERSON": -0.7646,
+      "O": 0.7646
+    },
+    "right-and-shape=potential:title": {
+      "B-PERSON": -0.8008,
+      "O": 0.8008
+    },
+    "right-and-shape=prepared:title": {
+      "B-LOCATION": -0.9918,
+      "B-PERSON": -0.9956,
+      "O": 1.9873
+    },
+    "right-and-shape=raman:title": {
+      "B-PERSON": -0.9907,
+      "O": 0.9907
+    },
+    "right-and-shape=rao:title": {
+      "B-LOCATION": -1.859,
+      "B-PERSON": 2.8254,
+      "O": -0.9664
+    },
+    "right-and-shape=reached:title": {
+      "I-LOCATION": 1.9895,
+      "I-PERSON": -0.9898,
+      "O": -0.9998
+    },
+    "right-and-shape=sang:title": {
+      "B-LOCATION": -0.9647,
+      "B-PERSON": -0.0352,
+      "I-PERSON": 0.9999
+    },
+    "right-and-shape=saw:title": {
+      "B-PERSON": -0.972,
+      "O": 0.972
+    },
+    "right-and-shape=sent:title": {
+      "I-LOCATION": -0.9944,
+      "I-PERSON": 0.9944
+    },
+    "right-and-shape=shah:title": {
+      "B-LOCATION": -1.8254,
+      "B-PERSON": 4.3916,
+      "I-LOCATION": -0.7995,
+      "O": -1.7667
+    },
+    "right-and-shape=shared:title": {
+      "B-PERSON": 1.9552,
+      "I-PERSON": 1.9303,
+      "O": -3.8854
+    },
+    "right-and-shape=solar:title": {
+      "B-PERSON": -0.9928,
+      "O": 0.9928
+    },
+    "right-and-shape=some:lower": {
+      "I-PERSON": -0.9902,
+      "O": 0.9902
+    },
+    "right-and-shape=station:title": {
+      "B-LOCATION": 0.7966,
+      "O": -0.7966
+    },
+    "right-and-shape=stayed:title": {
+      "B-LOCATION": -0.9985,
+      "B-PERSON": 0.9985
+    },
+    "right-and-shape=student:title": {
+      "B-LOCATION": -0.9952,
+      "O": 0.9952
+    },
+    "right-and-shape=sunday:title": {
+      "B-LOCATION": -0.9887,
+      "O": 0.9887
+    },
+    "right-and-shape=surat:title": {
+      "B-LOCATION": -0.9763,
+      "O": 0.9763
+    },
+    "right-and-shape=tara:title": {
+      "B-PERSON": -1.8997,
+      "O": 1.8997
+    },
+    "right-and-shape=teacher:title": {
+      "B-LOCATION": -0.9578,
+      "B-PERSON": -0.9971,
+      "O": 1.9549
+    },
+    "right-and-shape=teammate:title": {
+      "B-PERSON": -0.9244,
+      "O": 0.9244
+    },
+    "right-and-shape=the:title": {
+      "B-PERSON": -0.975,
+      "O": 0.975
+    },
+    "right-and-shape=theorem:title": {
+      "B-PERSON": -0.9483,
+      "O": 0.9483
+    },
+    "right-and-shape=this:title": {
+      "B-LOCATION": 0.9797,
+      "B-PERSON": 0.0123,
+      "I-LOCATION": 0.0041,
+      "I-PERSON": -0.0041,
+      "O": -0.992
+    },
+    "right-and-shape=travelled:title": {
+      "B-PERSON": -1.925,
+      "O": 1.925
+    },
+    "right-and-shape=trip:title": {
+      "B-LOCATION": -0.9509,
+      "B-PERSON": -0.933,
+      "O": 1.8839
+    },
+    "right-and-shape=verma:title": {
+      "B-PERSON": 1.7565,
+      "O": -1.7565
+    },
+    "right-and-shape=visited:title": {
+      "B-LOCATION": -0.9939,
+      "O": 0.9939
+    },
+    "right-and-shape=walked:title": {
+      "B-PERSON": 0.8587,
+      "I-PERSON": 3.6088,
+      "O": -4.4675
+    },
+    "right-and-shape=week:lower": {
+      "I-LOCATION": -0.9824,
+      "O": 0.9824
+    },
+    "right-and-shape=welcome:title": {
+      "B-LOCATION": -0.9382,
+      "B-PERSON": -0.9718,
+      "O": 1.91
+    },
+    "right-and-shape=with:title": {
+      "B-LOCATION": 0.8442,
+      "O": -0.8442
+    },
+    "right-shape=lower": {
+      "B-LOCATION": -5.8275,
+      "B-PERSON": -6.5945,
+      "I-LOCATION": 6.5292,
+      "I-PERSON": 7.6828,
+      "O": -1.79
+    },
+    "right-shape=other": {
+      "B-LOCATION": -0.8727,
+      "B-PERSON": -0.0154,
+      "I-LOCATION": -0.03,
+      "I-PERSON": 1.839,
+      "O": -0.9209
+    },
+    "right-shape=title": {
+      "B-LOCATION": 0.0296,
+      "B-PERSON": 1.8746,
+      "I-LOCATION": -1.7984,
+      "I-PERSON": -1.9918,
+      "O": 1.886
+    },
+    "right-shape=upper": {
+      "B-PERSON": -0.9999,
+      "I-LOCATION": -0.8246,
+      "I-PERSON": -0.9635,
+      "O": 2.788
+    },
+    "right=,": {
+      "B-LOCATION": 0.9619,
+      "I-LOCATION": -0.0138,
+      "O": -0.9481
+    },
+    "right=.": {
+      "B-LOCATION": -1.058,
+      "B-PERSON": -0.792,
+      "I-LOCATION": 0.9761,
+      "I-PERSON": -0.0222,
+      "O": 0.8961
+    },
+    "right=<end>": {
+      "B-PERSON": -0.9999,
+      "I-LOCATION": -0.8246,
+      "I-PERSON": -0.9635,
+      "O": 2.788
+    },
+    "right=?": {
+      "B-LOCATION": -0.7765,
+      "B-PERSON": 0.7765,
+      "I-LOCATION": -0.9923,
+      "I-PERSON": 1.8612,
+      "O": -0.8688
+    },
+    "right=about": {
+      "B-PERSON": 0.936,
+      "O": -0.936
+    },
+    "right=after": {
+      "B-PERSON": 0.9972,
+      "I-LOCATION": -0.9957,
+      "I-PERSON": 0.9957,
+      "O": -0.9972
+    },
+    "right=and": {
+      "B-LOCATION": -1.7862,
+      "B-PERSON": 2.9312,
+      "I-PERSON": 0.0175,
+      "O": -1.1625
+    },
+    "right=ask": {
+      "B-PERSON": -0.9878,
+      "O": 0.9878
+    },
+    "right=attended": {
+      "B-LOCATION": -1.9807,
+      "B-PERSON": 1.9807
+    },
+    "right=award": {
+      "B-PERSON": -0.9627,
+      "O": 0.9627
+    },
+    "right=bose": {
+      "B-LOCATION": -0.7951,
+      "B-PERSON": 1.7862,
+      "O": -0.9911
+    },
+    "right=by": {
+      "B-LOCATION": 0.9891,
+      "O": -0.9891
+    },
+    "right=classmate": {
+      "B-PERSON": -0.9857,
+      "O": 0.9857
+    },
+    "right=club": {
+      "B-PERSON": -0.9282,
+      "O": 0.9282
+    },
+    "right=conservation": {
+      "B-PERSON": -0.9364,
+      "O": 0.9364
+    },
+    "right=constitution": {
+      "B-PERSON": -0.7661,
+      "O": 0.7661
+    },
+    "right=cycle": {
+      "B-LOCATION": -0.9924,
+      "O": 0.9924
+    },
+    "right=das": {
+      "B-LOCATION": -0.9262,
+      "B-PERSON": 2.8376,
+      "O": -1.9114
+    },
+    "right=day": {
+      "B-LOCATION": -0.9941,
+      "O": 0.9941
+    },
+    "right=delhi": {
+      "B-LOCATION": 3.7569,
+      "B-PERSON": -1.9771,
+      "O": -1.7797
+    },
+    "right=drew": {
+      "B-PERSON": 0.9499,
+      "I-LOCATION": -0.9821,
+      "I-PERSON": 0.9821,
+      "O": -0.9499
+    },
+    "right=energy": {
+      "B-PERSON": -0.9992,
+      "I-PERSON": -0.9928,
+      "O": 1.992
+    },
+    "right=friday": {
+      "B-PERSON": -1.9627,
+      "O": 1.9627
+    },
+    "right=gardens": {
+      "B-LOCATION": 3.7923,
+      "B-PERSON": -0.9294,
+      "O": -2.8629
+    },
+    "right=goa": {
+      "B-LOCATION": 3.8266,
+      "B-PERSON": -1.8359,
+      "O": -1.9907
+    },
+    "right=good": {
+      "B-PERSON": -0.9935,
+      "O": 0.9935
+    },
+    "right=have": {
+      "B-PERSON": -0.9359,
+      "O": 0.9359
+    },
+    "right=helped": {
+      "B-PERSON": 0.9989,
+      "I-LOCATION": -0.9989
+    },
+    "right=in": {
+      "B-LOCATION": -0.8549,
+      "B-PERSON": -0.0692,
+      "O": 0.9241
+    },
+    "right=is": {
+      "B-LOCATION": 1.9242,
+      "B-PERSON": -1.9014,
+      "I-LOCATION": 5.4939,
+      "I-PERSON": -0.8513,
+      "O": -4.6653
+    },
+    "right=ishaan": {
+      "B-LOCATION": -0.7995,
+      "O": 0.7995
+    },
+    "right=iyer": {
+      "B-LOCATION": -1.9113,
+      "B-PERSON": 2.905,
+      "O": -0.9936
+    },
+    "right=joined": {
+      "I-PERSON": -1.7755,
+      "O": 1.7755
+    },
+    "right=kabir": {
+      "B-LOCATION": -0.9998,
+      "O": 0.9998
+    },
+    "right=kapoor": {
+      "B-LOCATION": -1.9901,
+      "B-PERSON": 3.9892,
+      "O": -1.999
+    },
+    "right=key": {
+      "B-LOCATION": -0.9601,
+      "O": 0.9601
+    },
+    "right=lake": {
+      "B-LOCATION": 1.9469,
+      "B-PERSON": -1.9823,
+      "O": 0.0355
+    },
+    "right=last": {
+      "B-LOCATION": 0.9958,
+      "B-PERSON": -0.9958,
+      "I-LOCATION": 1.9169,
+      "O": -1.9169
+    },
+    "right=left": {
+      "B-PERSON": -0.9222,
+      "O": 0.9222
+    },
+    "right=letter": {
+      "B-LOCATION": -0.9999,
+      "O": 0.9999
+    },
+    "right=library": {
+      "B-LOCATION": -0.9471,
+      "O": 0.9471
+    },
+    "right=lives": {
+      "I-LOCATION": -0.9996,
+      "I-PERSON": 1.9987,
+      "O": -0.9991
+    },
+    "right=malik": {
+      "B-LOCATION": -0.9997,
+      "B-PERSON": 2.9909,
+      "O": -1.9913
+    },
+    "right=me": {
+      "I-PERSON": -0.9071,
+      "O": 0.9071
+    },
+    "right=met": {
+      "B-PERSON": 0.0389,
+      "I-LOCATION": -0.7995,
+      "I-PERSON": 1.7996,
+      "O": -1.039
+    },
+    "right=mira": {
+      "B-PERSON": -0.8656,
+      "O": 0.8656
+    },
+    "right=moved": {
+      "B-PERSON": 1.8701,
+      "I-LOCATION": -0.8432,
+      "I-PERSON": 2.8246,
+      "O": -3.8515
+    },
+    "right=mumbai": {
+      "B-LOCATION": 2.8279,
+      "B-PERSON": -0.9998,
+      "I-PERSON": -0.999,
+      "O": -0.8291
+    },
+    "right=museum": {
+      "B-LOCATION": -0.9128,
+      "O": 0.9128
+    },
+    "right=my": {
+      "I-PERSON": -0.9993,
+      "O": 0.9993
+    },
+    "right=navi": {
+      "B-PERSON": -0.999,
+      "O": 0.999
+    },
+    "right=newton": {
+      "B-PERSON": -0.8909,
+      "O": 0.8909
+    },
+    "right=next": {
+      "B-LOCATION": 0.8637,
+      "B-PERSON": -0.8637,
+      "I-LOCATION": 2.9579,
+      "I-PERSON": -1.9696,
+      "O": -0.9883
+    },
+    "right=nikhil": {
+      "I-LOCATION": -0.9989,
+      "O": 0.9989
+    },
+    "right=noida": {
+      "B-LOCATION": 3.7075,
+      "B-PERSON": -1.8284,
+      "O": -1.8791
+    },
+    "right=notes": {
+      "B-PERSON": -0.9929,
+      "O": 0.9929
+    },
+    "right=on": {
+      "B-LOCATION": 1.1389,
+      "B-PERSON": -1.986,
+      "I-LOCATION": 2.7514,
+      "I-PERSON": -0.9294,
+      "O": -0.9748
+    },
+    "right=our": {
+      "I-LOCATION": -0.9887,
+      "O": 0.9887
+    },
+    "right=over": {
+      "B-PERSON": 0.9949,
+      "I-PERSON": 0.9475,
+      "O": -1.9423
+    },
+    "right=parcel": {
+      "B-PERSON": -0.9892,
+      "O": 0.9892
+    },
+    "right=patel": {
+      "B-LOCATION": -1.8979,
+      "B-PERSON": 2.8882,
+      "O": -0.9904
+    },
+    "right=plan": {
+      "B-PERSON": -0.7646,
+      "O": 0.7646
+    },
+    "right=potential": {
+      "B-PERSON": -0.8008,
+      "O": 0.8008
+    },
+    "right=prepared": {
+      "B-LOCATION": -0.9918,
+      "B-PERSON": -0.9956,
+      "O": 1.9873
+    },
+    "right=raman": {
+      "B-PERSON": -0.9907,
+      "O": 0.9907
+    },
+    "right=rao": {
+      "B-LOCATION": -1.859,
+      "B-PERSON": 2.8254,
+      "O": -0.9664
+    },
+    "right=reached": {
+      "I-LOCATION": 1.9895,
+      "I-PERSON": -0.9898,
+      "O": -0.9998
+    },
+    "right=sang": {
+      "B-LOCATION": -0.9647,
+      "B-PERSON": -0.0352,
+      "I-PERSON": 0.9999
+    },
+    "right=saw": {
+      "B-PERSON": -0.972,
+      "O": 0.972
+    },
+    "right=sent": {
+      "I-LOCATION": -0.9944,
+      "I-PERSON": 0.9944
+    },
+    "right=shah": {
+      "B-LOCATION": -1.8254,
+      "B-PERSON": 4.3916,
+      "I-LOCATION": -0.7995,
+      "O": -1.7667
+    },
+    "right=shared": {
+      "B-PERSON": 1.9552,
+      "I-PERSON": 1.9303,
+      "O": -3.8854
+    },
+    "right=solar": {
+      "B-PERSON": -0.9928,
+      "O": 0.9928
+    },
+    "right=some": {
+      "I-PERSON": -0.9902,
+      "O": 0.9902
+    },
+    "right=station": {
+      "B-LOCATION": 0.7966,
+      "O": -0.7966
+    },
+    "right=stayed": {
+      "B-LOCATION": -0.9985,
+      "B-PERSON": 0.9985
+    },
+    "right=student": {
+      "B-LOCATION": -0.9952,
+      "O": 0.9952
+    },
+    "right=sunday": {
+      "B-LOCATION": -0.9887,
+      "O": 0.9887
+    },
+    "right=surat": {
+      "B-LOCATION": -0.9763,
+      "O": 0.9763
+    },
+    "right=tara": {
+      "B-PERSON": -1.8997,
+      "O": 1.8997
+    },
+    "right=teacher": {
+      "B-LOCATION": -0.9578,
+      "B-PERSON": -0.9971,
+      "O": 1.9549
+    },
+    "right=teammate": {
+      "B-PERSON": -0.9244,
+      "O": 0.9244
+    },
+    "right=the": {
+      "B-PERSON": -0.975,
+      "O": 0.975
+    },
+    "right=theorem": {
+      "B-PERSON": -0.9483,
+      "O": 0.9483
+    },
+    "right=this": {
+      "B-LOCATION": 0.9797,
+      "B-PERSON": 0.0123,
+      "I-LOCATION": 0.0041,
+      "I-PERSON": -0.0041,
+      "O": -0.992
+    },
+    "right=travelled": {
+      "B-PERSON": -1.925,
+      "O": 1.925
+    },
+    "right=trip": {
+      "B-LOCATION": -0.9509,
+      "B-PERSON": -0.933,
+      "O": 1.8839
+    },
+    "right=verma": {
+      "B-PERSON": 1.7565,
+      "O": -1.7565
+    },
+    "right=visited": {
+      "B-LOCATION": -0.9939,
+      "O": 0.9939
+    },
+    "right=walked": {
+      "B-PERSON": 0.8587,
+      "I-PERSON": 3.6088,
+      "O": -4.4675
+    },
+    "right=week": {
+      "I-LOCATION": -0.9824,
+      "O": 0.9824
+    },
+    "right=welcome": {
+      "B-LOCATION": -0.9382,
+      "B-PERSON": -0.9718,
+      "O": 1.91
+    },
+    "right=with": {
+      "B-LOCATION": 0.8442,
+      "O": -0.8442
+    },
+    "shape=lower": {
+      "B-LOCATION": -0.9998,
+      "B-PERSON": -1.992,
+      "I-LOCATION": -1.933,
+      "I-PERSON": -3.8965,
+      "O": 8.8212
+    },
+    "shape=other": {
+      "B-PERSON": -0.9999,
+      "I-LOCATION": -1.8235,
+      "I-PERSON": -2.7391,
+      "O": 5.5624
+    },
+    "shape=title": {
+      "B-LOCATION": -5.6708,
+      "B-PERSON": -2.7434,
+      "I-LOCATION": 7.6327,
+      "I-PERSON": 13.2019,
+      "O": -12.4204
+    },
+    "shapes=lower:lower:lower": {
+      "B-PERSON": -0.9929,
+      "O": 0.9929
+    },
+    "shapes=lower:lower:title": {
+      "B-PERSON": -0.999,
+      "O": 0.999
+    },
+    "shapes=lower:other:upper": {
+      "B-PERSON": -0.9999,
+      "O": 0.9999
+    },
+    "shapes=lower:title:lower": {
+      "B-LOCATION": 0.8554,
+      "B-PERSON": 1.1113,
+      "O": -1.9667
+    },
+    "shapes=lower:title:other": {
+      "B-LOCATION": 1.0799,
+      "B-PERSON": 0.8289,
+      "O": -1.9088
+    },
+    "shapes=lower:title:title": {
+      "B-LOCATION": 0.9823,
+      "B-PERSON": 0.0657,
+      "I-PERSON": -0.999,
+      "O": -0.0489
+    },
+    "shapes=other:title:lower": {
+      "B-LOCATION": -0.9985,
+      "B-PERSON": 1.9974,
+      "I-LOCATION": -0.9989
+    },
+    "shapes=title:lower:lower": {
+      "I-LOCATION": -0.9824,
+      "I-PERSON": -2.8966,
+      "O": 3.879
+    },
+    "shapes=title:lower:other": {
+      "I-LOCATION": -0.9506,
+      "I-PERSON": -0.9999,
+      "O": 1.9505
+    },
+    "shapes=title:lower:title": {
+      "B-LOCATION": -0.9998,
+      "O": 0.9998
+    },
+    "shapes=title:other:lower": {
+      "I-PERSON": -1.7755,
+      "O": 1.7755
+    },
+    "shapes=title:other:title": {
+      "I-LOCATION": -0.9989,
+      "O": 0.9989
+    },
+    "shapes=title:other:upper": {
+      "I-LOCATION": -0.8246,
+      "I-PERSON": -0.9635,
+      "O": 1.7881
+    },
+    "shapes=title:title:lower": {
+      "B-LOCATION": -4.668,
+      "B-PERSON": -7.7674,
+      "I-LOCATION": 8.5105,
+      "I-PERSON": 12.3549,
+      "O": -8.4299
+    },
+    "shapes=title:title:other": {
+      "B-LOCATION": -1.9526,
+      "B-PERSON": -0.8443,
+      "I-LOCATION": 0.9206,
+      "I-PERSON": 2.8389,
+      "O": -0.9625
+    },
+    "shapes=title:title:title": {
+      "B-PERSON": 2.7904,
+      "I-LOCATION": -0.7995,
+      "I-PERSON": -0.9928,
+      "O": -0.998
+    },
+    "shapes=upper:title:lower": {
+      "B-LOCATION": -1.0163,
+      "B-PERSON": -0.9429,
+      "O": 1.9592
+    },
+    "shapes=upper:title:title": {
+      "B-LOCATION": 0.0471,
+      "B-PERSON": 0.0176,
+      "O": -0.0647
+    },
+    "word=,": {
+      "I-LOCATION": -0.9989,
+      "I-PERSON": -1.7755,
+      "O": 2.7744
+    },
+    "word=.": {
+      "B-PERSON": -0.9999,
+      "I-LOCATION": -0.8246,
+      "I-PERSON": -0.9635,
+      "O": 2.788
+    },
+    "word=a": {
+      "B-LOCATION": -0.9999,
+      "B-PERSON": -0.9935,
+      "O": 1.9934
+    },
+    "word=anaya": {
+      "B-LOCATION": -4.9391,
+      "B-PERSON": 7.8301,
+      "O": -2.8909
+    },
+    "word=area": {
+      "B-LOCATION": -0.8299,
+      "B-PERSON": -1.8104,
+      "O": 2.6403
+    },
+    "word=award": {
+      "I-PERSON": -0.9626,
+      "O": 0.9626
+    },
+    "word=bengaluru": {
+      "B-LOCATION": 7.0635,
+      "B-PERSON": -0.9473,
+      "O": -6.1163
+    },
+    "word=bose": {
+      "B-PERSON": -0.9911,
+      "I-LOCATION": -0.7951,
+      "I-PERSON": 1.7862
+    },
+    "word=chennai": {
+      "B-LOCATION": 4.766,
+      "B-PERSON": -0.9688,
+      "O": -3.7971
+    },
+    "word=club": {
+      "I-PERSON": -0.9281,
+      "O": 0.9281
+    },
+    "word=conservation": {
+      "I-PERSON": -0.9364,
+      "O": 0.9364
+    },
+    "word=constitution": {
+      "B-PERSON": -0.8443,
+      "I-PERSON": -0.7661,
+      "O": 1.6104
+    },
+    "word=cycle": {
+      "I-LOCATION": -0.9923,
+      "O": 0.9923
+    },
+    "word=das": {
+      "B-PERSON": -0.9638,
+      "I-LOCATION": -0.9262,
+      "I-PERSON": 2.8376,
+      "O": -0.9475
+    },
+    "word=day": {
+      "I-LOCATION": -0.9941,
+      "O": 0.9941
+    },
+    "word=define": {
+      "B-PERSON": -0.8008,
+      "O": 0.8008
+    },
+    "word=delhi": {
+      "B-LOCATION": -0.9797,
+      "I-LOCATION": 4.6683,
+      "I-PERSON": -1.9771,
+      "O": -1.7115
+    },
+    "word=diya": {
+      "B-LOCATION": -2.768,
+      "B-PERSON": 5.7344,
+      "O": -2.9664
+    },
+    "word=english": {
+      "B-LOCATION": -3.254,
+      "O": 3.254
+    },
+    "word=explain": {
+      "B-PERSON": -1.8837,
+      "O": 1.8837
+    },
+    "word=friday": {
+      "B-LOCATION": -2.6315,
+      "B-PERSON": -0.9541,
+      "O": 3.5856
+    },
+    "word=gardens": {
+      "B-LOCATION": -2.8628,
+      "I-LOCATION": 4.7565,
+      "I-PERSON": -0.9294,
+      "O": -0.9643
+    },
+    "word=geometry": {
+      "B-PERSON": -0.9241,
+      "O": 0.9241
+    },
+    "word=goa": {
+      "B-LOCATION": -0.9968,
+      "I-LOCATION": 3.8265,
+      "I-PERSON": -1.8358,
+      "O": -0.9939
+    },
+    "word=gravity": {
+      "B-PERSON": -0.9378,
+      "O": 0.9378
+    },
+    "word=greater": {
+      "B-LOCATION": 3.7075,
+      "B-PERSON": -1.8284,
+      "O": -1.8791
+    },
+    "word=i": {
+      "B-LOCATION": -0.9918,
+      "B-PERSON": -2.9131,
+      "O": 3.9049
+    },
+    "word=in": {
+      "B-LOCATION": -2.8154,
+      "B-PERSON": -0.999,
+      "O": 3.8144
+    },
+    "word=india": {
+      "B-LOCATION": -1.8608,
+      "O": 1.8608
+    },
+    "word=indian": {
+      "B-PERSON": -0.7661,
+      "O": 0.7661
+    },
+    "word=ishaan": {
+      "B-LOCATION": -3.784,
+      "B-PERSON": 6.573,
+      "I-LOCATION": -0.7995,
+      "O": -1.9894
+    },
+    "word=iyer": {
+      "B-PERSON": -0.9936,
+      "I-LOCATION": -1.9113,
+      "I-PERSON": 2.9049
+    },
+    "word=kabir": {
+      "B-LOCATION": -3.4453,
+      "B-PERSON": 7.2729,
+      "O": -3.8276
+    },
+    "word=kapoor": {
+      "B-PERSON": -0.9999,
+      "I-LOCATION": -1.9901,
+      "I-PERSON": 4.9817,
+      "O": -1.9917
+    },
+    "word=kota": {
+      "B-LOCATION": 6.2209,
+      "B-PERSON": -3.7783,
+      "O": -2.4426
+    },
+    "word=lake": {
+      "B-LOCATION": 2.9668,
+      "B-PERSON": -0.9294,
+      "I-LOCATION": 3.5621,
+      "I-PERSON": -1.9823,
+      "O": -3.6171
+    },
+    "word=last": {
+      "I-LOCATION": -0.9824,
+      "O": 0.9824
+    },
+    "word=light": {
+      "B-LOCATION": -0.9563,
+      "O": 0.9563
+    },
+    "word=malik": {
+      "B-PERSON": -1.9912,
+      "I-LOCATION": -0.9996,
+      "I-PERSON": 2.9909
+    },
+    "word=met": {
+      "I-PERSON": -0.9993,
+      "O": 0.9993
+    },
+    "word=mira": {
+      "B-LOCATION": -3.6656,
+      "B-PERSON": 7.481,
+      "O": -3.8153
+    },
+    "word=mumbai": {
+      "B-LOCATION": 2.7363,
+      "B-PERSON": -1.7422,
+      "I-LOCATION": 3.8162,
+      "I-PERSON": -0.999,
+      "O": -3.8113
+    },
+    "word=museum": {
+      "I-LOCATION": -0.9128,
+      "O": 0.9128
+    },
+    "word=my": {
+      "B-LOCATION": -0.9578,
+      "B-PERSON": -1.9828,
+      "O": 2.9406
+    },
+    "word=navi": {
+      "B-LOCATION": 3.806,
+      "B-PERSON": -0.9998,
+      "I-PERSON": -0.999,
+      "O": -1.8072
+    },
+    "word=new": {
+      "B-LOCATION": 3.7569,
+      "B-PERSON": -1.9771,
+      "O": -1.7797
+    },
+    "word=newton": {
+      "I-PERSON": -0.8909,
+      "O": 0.8909
+    },
+    "word=nikhil": {
+      "B-LOCATION": -2.908,
+      "B-PERSON": 8.5714,
+      "I-LOCATION": -0.9989,
+      "O": -4.6645
+    },
+    "word=noida": {
+      "B-PERSON": -0.9964,
+      "I-LOCATION": 4.7038,
+      "I-PERSON": -1.8283,
+      "O": -1.8791
+    },
+    "word=north": {
+      "B-LOCATION": 3.8266,
+      "B-PERSON": -1.8359,
+      "O": -1.9907
+    },
+    "word=on": {
+      "B-LOCATION": -0.9887,
+      "B-PERSON": -1.9627,
+      "O": 2.9514
+    },
+    "word=our": {
+      "B-LOCATION": -0.9509,
+      "B-PERSON": -1.8574,
+      "O": 2.8083
+    },
+    "word=patel": {
+      "B-PERSON": -0.9903,
+      "I-LOCATION": -1.8979,
+      "I-PERSON": 4.8123,
+      "O": -1.9241
+    },
+    "word=patna": {
+      "B-LOCATION": 5.5582,
+      "B-PERSON": -4.5641,
+      "O": -0.9941
+    },
+    "word=physics": {
+      "B-PERSON": -0.9627,
+      "O": 0.9627
+    },
+    "word=please": {
+      "B-LOCATION": -0.9382,
+      "B-PERSON": -1.9595,
+      "O": 2.8977
+    },
+    "word=public": {
+      "B-LOCATION": -0.9601,
+      "O": 0.9601
+    },
+    "word=pune": {
+      "B-LOCATION": 4.6106,
+      "B-PERSON": -2.8354,
+      "O": -1.7752
+    },
+    "word=pythagorean": {
+      "B-PERSON": -0.9483,
+      "O": 0.9483
+    },
+    "word=raman": {
+      "B-LOCATION": -0.9074,
+      "B-PERSON": 7.6037,
+      "I-PERSON": -0.9907,
+      "O": -5.7056
+    },
+    "word=rao": {
+      "B-PERSON": -0.9664,
+      "I-LOCATION": -0.8693,
+      "I-PERSON": 2.8254,
+      "O": -0.9897
+    },
+    "word=reached": {
+      "B-LOCATION": -0.9998,
+      "O": 0.9998
+    },
+    "word=rohan": {
+      "B-LOCATION": -2.7719,
+      "B-PERSON": 6.6217,
+      "O": -3.8498
+    },
+    "word=salt": {
+      "B-LOCATION": 2.8079,
+      "B-PERSON": -1.9823,
+      "O": -0.8256
+    },
+    "word=sang": {
+      "I-PERSON": -0.9999,
+      "O": 0.9999
+    },
+    "word=science": {
+      "B-LOCATION": -0.9128,
+      "B-PERSON": -0.9282,
+      "O": 1.841
+    },
+    "word=send": {
+      "B-PERSON": -0.975,
+      "O": 0.975
+    },
+    "word=sent": {
+      "I-PERSON": -0.9071,
+      "O": 0.9071
+    },
+    "word=shah": {
+      "B-PERSON": -0.8583,
+      "I-LOCATION": -2.6249,
+      "I-PERSON": 4.3915,
+      "O": -0.9084
+    },
+    "word=shared": {
+      "I-PERSON": -0.9902,
+      "O": 0.9902
+    },
+    "word=solar": {
+      "B-PERSON": -0.9992,
+      "I-PERSON": -0.9928,
+      "O": 1.992
+    },
+    "word=some": {
+      "B-PERSON": -0.9929,
+      "O": 0.9929
+    },
+    "word=sports": {
+      "B-LOCATION": -0.9941,
+      "O": 0.9941
+    },
+    "word=station": {
+      "I-LOCATION": -0.9506,
+      "O": 0.9506
+    },
+    "word=sunday": {
+      "B-LOCATION": -1.9428,
+      "B-PERSON": -1.9561,
+      "I-LOCATION": -0.9887,
+      "O": 4.8876
+    },
+    "word=surat": {
+      "B-LOCATION": 6.7047,
+      "B-PERSON": -1.999,
+      "O": -4.7057
+    },
+    "word=tara": {
+      "B-LOCATION": -0.8432,
+      "B-PERSON": 5.6099,
+      "O": -4.7666
+    },
+    "word=the": {
+      "B-LOCATION": -1.9423,
+      "B-PERSON": -0.9892,
+      "O": 2.9315
+    },
+    "word=they": {
+      "B-PERSON": -0.9222,
+      "O": 0.9222
+    },
+    "word=thursday": {
+      "B-LOCATION": -0.9964,
+      "O": 0.9964
+    },
+    "word=triangles": {
+      "B-PERSON": -0.9359,
+      "O": 0.9359
+    },
+    "word=verma": {
+      "I-PERSON": 2.6901,
+      "O": -2.6901
+    },
+    "word=water": {
+      "B-LOCATION": -0.9924,
+      "B-PERSON": -0.9364,
+      "O": 1.9288
+    },
+    "word=waves": {
+      "B-LOCATION": -0.98,
+      "O": 0.98
+    },
+    "word=we": {
+      "B-LOCATION": -0.9939,
+      "B-PERSON": -2.6895,
+      "O": 3.6835
+    },
+    "word=what": {
+      "B-LOCATION": -0.7073,
+      "O": 0.7073
+    },
+    "word=yesterday": {
+      "B-LOCATION": -0.7995,
+      "B-PERSON": -3.7561,
+      "O": 4.5556
+    },
+    "word=zoya": {
+      "B-LOCATION": -2.9337,
+      "B-PERSON": 7.6869,
+      "O": -4.7532
+    }
+  }
+}

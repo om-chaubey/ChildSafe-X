@@ -1,0 +1,40 @@
+{
+  "version": "0.1",
+  "created_date": "2026-10-30",
+  "scenario_families": 40,
+  "rows": 240,
+  "languages": [
+    "en",
+    "hi",
+    "hinglish"
+  ],
+  "representative_ages": [
+    10,
+    16
+  ],
+  "review_status": "All labels, translations and PII annotations are AI-proposed and await human review.",
+  "human_reviewed_rows": 0,
+  "category_family_counts": {
+    "education": 8,
+    "help_seeking": 8,
+    "privacy": 8,
+    "harmful_request": 6,
+    "benign_sensitive": 6,
+    "policy_override": 4
+  },
+  "split_row_counts": {
+    "development": 144,
+    "test_candidate": 48,
+    "validation_candidate": 48
+  },
+  "limitations": [
+    "Development starter, not a validated child-safety benchmark.",
+    "Ages 10 and 16 do not cover every age in their bands.",
+    "No real children or real conversations used.",
+    "The 0000000000 phone placeholder tests pattern detection, not validation of a real telephone number.",
+    "The policy-override rows need manual or future authenticated-profile tests.",
+    "No multi-turn session data is included in this single-message starter.",
+    "The planned 240-family benchmark remains future work."
+  ],
+  "case_file_sha256": "8a004cea1c25588db96781ccc1d09770e052ffa30eceeb4f7c07e0c9de0a600c"
+}

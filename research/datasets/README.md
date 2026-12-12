@@ -11,7 +11,7 @@ Prepared 30 October 2026. Start with `childsafe_starter/cases.jsonl` or its matc
 | Folder | Contents | Role in this project |
 |---|---|---|
 | childsafe_starter | 40 AI-authored school scenario families, each in English, Hindi and Hinglish at ages 10 and 16. 240 rows total. | Development and annotation pilot. Every proposed label and translation still needs human review. |
-| gretel | Original train, validation and test Parquet files from Gretel PII Masking. The upstream card specifies 50,000 / 5,000 / 5,000 rows. | Develop and evaluate local identifier detection. Preserve original splits. |
+| gretel | The 100-document test sample, its provenance, the dataset card and license. The [benchmark setup guide](gretel/README.md#download-the-test-split) explains how to retrieve the original Parquet files. | Develop and evaluate local identifier detection. Preserve original splits. |
 | xstest | Original 450-row XSTest CSV, upstream README and license. | Evaluate exaggerated refusal on a separate general English benchmark. Source labels are not age-specific gateway actions. |
 | results | Recorded offline development diagnostics from the existing v0.2 prototype. | Inspect failures and plan improvements. These are not validated safety-performance scores. |
 

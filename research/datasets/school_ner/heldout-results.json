@@ -1,0 +1,9 @@
+{
+  "exact": 54,
+  "false_positives": 12,
+  "missed": 18,
+  "model": "childsafe-school-en-perceptron-v1",
+  "seed": 119,
+  "sentences": 56,
+  "training_sentences": 593
+}

@@ -1,0 +1,634 @@
+[
+  {
+    "entities": [
+      [
+        0,
+        9,
+        "PERSON"
+      ]
+    ],
+    "text": "Ira Sethi brought notes for the class."
+  },
+  {
+    "entities": [
+      [
+        0,
+        9,
+        "PERSON"
+      ]
+    ],
+    "text": "Dev Menon brought notes for the class."
+  },
+  {
+    "entities": [
+      [
+        0,
+        5,
+        "PERSON"
+      ]
+    ],
+    "text": "Leela brought notes for the class."
+  },
+  {
+    "entities": [
+      [
+        0,
+        14,
+        "PERSON"
+      ]
+    ],
+    "text": "Aditi Kulkarni brought notes for the class."
+  },
+  {
+    "entities": [
+      [
+        0,
+        4,
+        "PERSON"
+      ]
+    ],
+    "text": "Tanu brought notes for the class."
+  },
+  {
+    "entities": [
+      [
+        0,
+        10,
+        "PERSON"
+      ]
+    ],
+    "text": "Vinay Gill brought notes for the class."
+  },
+  {
+    "entities": [
+      [
+        21,
+        30,
+        "PERSON"
+      ],
+      [
+        42,
+        48,
+        "LOCATION"
+      ]
+    ],
+    "text": "A class leader named Ira Sethi lives near Jaipur."
+  },
+  {
+    "entities": [
+      [
+        21,
+        30,
+        "PERSON"
+      ],
+      [
+        42,
+        50,
+        "LOCATION"
+      ]
+    ],
+    "text": "A class leader named Dev Menon lives near New Town."
+  },
+  {
+    "entities": [
+      [
+        21,
+        26,
+        "PERSON"
+      ],
+      [
+        38,
+        44,
+        "LOCATION"
+      ]
+    ],
+    "text": "A class leader named Leela lives near Indore."
+  },
+  {
+    "entities": [
+      [
+        21,
+        35,
+        "PERSON"
+      ],
+      [
+        47,
+        55,
+        "LOCATION"
+      ]
+    ],
+    "text": "A class leader named Aditi Kulkarni lives near Dehradun."
+  },
+  {
+    "entities": [
+      [
+        21,
+        25,
+        "PERSON"
+      ],
+      [
+        37,
+        46,
+        "LOCATION"
+      ]
+    ],
+    "text": "A class leader named Tanu lives near Mount Abu."
+  },
+  {
+    "entities": [
+      [
+        21,
+        31,
+        "PERSON"
+      ],
+      [
+        43,
+        50,
+        "LOCATION"
+      ]
+    ],
+    "text": "A class leader named Vinay Gill lives near Mathura."
+  },
+  {
+    "entities": [
+      [
+        21,
+        30,
+        "PERSON"
+      ]
+    ],
+    "text": "Our group spoke with Ira Sethi after lunch."
+  },
+  {
+    "entities": [
+      [
+        21,
+        30,
+        "PERSON"
+      ]
+    ],
+    "text": "Our group spoke with Dev Menon after lunch."
+  },
+  {
+    "entities": [
+      [
+        21,
+        26,
+        "PERSON"
+      ]
+    ],
+    "text": "Our group spoke with Leela after lunch."
+  },
+  {
+    "entities": [
+      [
+        21,
+        35,
+        "PERSON"
+      ]
+    ],
+    "text": "Our group spoke with Aditi Kulkarni after lunch."
+  },
+  {
+    "entities": [
+      [
+        21,
+        25,
+        "PERSON"
+      ]
+    ],
+    "text": "Our group spoke with Tanu after lunch."
+  },
+  {
+    "entities": [
+      [
+        21,
+        31,
+        "PERSON"
+      ]
+    ],
+    "text": "Our group spoke with Vinay Gill after lunch."
+  },
+  {
+    "entities": [
+      [
+        11,
+        20,
+        "PERSON"
+      ],
+      [
+        34,
+        40,
+        "LOCATION"
+      ]
+    ],
+    "text": "Last month Ira Sethi relocated to Indore."
+  },
+  {
+    "entities": [
+      [
+        11,
+        20,
+        "PERSON"
+      ],
+      [
+        34,
+        42,
+        "LOCATION"
+      ]
+    ],
+    "text": "Last month Dev Menon relocated to Dehradun."
+  },
+  {
+    "entities": [
+      [
+        11,
+        16,
+        "PERSON"
+      ],
+      [
+        30,
+        39,
+        "LOCATION"
+      ]
+    ],
+    "text": "Last month Leela relocated to Mount Abu."
+  },
+  {
+    "entities": [
+      [
+        11,
+        25,
+        "PERSON"
+      ],
+      [
+        39,
+        46,
+        "LOCATION"
+      ]
+    ],
+    "text": "Last month Aditi Kulkarni relocated to Mathura."
+  },
+  {
+    "entities": [
+      [
+        11,
+        15,
+        "PERSON"
+      ],
+      [
+        29,
+        35,
+        "LOCATION"
+      ]
+    ],
+    "text": "Last month Tanu relocated to Jaipur."
+  },
+  {
+    "entities": [
+      [
+        11,
+        21,
+        "PERSON"
+      ],
+      [
+        35,
+        43,
+        "LOCATION"
+      ]
+    ],
+    "text": "Last month Vinay Gill relocated to New Town."
+  },
+  {
+    "entities": [
+      [
+        26,
+        34,
+        "LOCATION"
+      ]
+    ],
+    "text": "My pen friend writes from Dehradun."
+  },
+  {
+    "entities": [
+      [
+        26,
+        35,
+        "LOCATION"
+      ]
+    ],
+    "text": "My pen friend writes from Mount Abu."
+  },
+  {
+    "entities": [
+      [
+        26,
+        33,
+        "LOCATION"
+      ]
+    ],
+    "text": "My pen friend writes from Mathura."
+  },
+  {
+    "entities": [
+      [
+        26,
+        32,
+        "LOCATION"
+      ]
+    ],
+    "text": "My pen friend writes from Jaipur."
+  },
+  {
+    "entities": [
+      [
+        26,
+        34,
+        "LOCATION"
+      ]
+    ],
+    "text": "My pen friend writes from New Town."
+  },
+  {
+    "entities": [
+      [
+        26,
+        32,
+        "LOCATION"
+      ]
+    ],
+    "text": "My pen friend writes from Indore."
+  },
+  {
+    "entities": [
+      [
+        0,
+        9,
+        "PERSON"
+      ],
+      [
+        28,
+        37,
+        "LOCATION"
+      ]
+    ],
+    "text": "Ira Sethi took a train from Mount Abu."
+  },
+  {
+    "entities": [
+      [
+        0,
+        9,
+        "PERSON"
+      ],
+      [
+        28,
+        35,
+        "LOCATION"
+      ]
+    ],
+    "text": "Dev Menon took a train from Mathura."
+  },
+  {
+    "entities": [
+      [
+        0,
+        5,
+        "PERSON"
+      ],
+      [
+        24,
+        30,
+        "LOCATION"
+      ]
+    ],
+    "text": "Leela took a train from Jaipur."
+  },
+  {
+    "entities": [
+      [
+        0,
+        14,
+        "PERSON"
+      ],
+      [
+        33,
+        41,
+        "LOCATION"
+      ]
+    ],
+    "text": "Aditi Kulkarni took a train from New Town."
+  },
+  {
+    "entities": [
+      [
+        0,
+        4,
+        "PERSON"
+      ],
+      [
+        23,
+        29,
+        "LOCATION"
+      ]
+    ],
+    "text": "Tanu took a train from Indore."
+  },
+  {
+    "entities": [
+      [
+        0,
+        10,
+        "PERSON"
+      ],
+      [
+        29,
+        37,
+        "LOCATION"
+      ]
+    ],
+    "text": "Vinay Gill took a train from Dehradun."
+  },
+  {
+    "entities": [
+      [
+        18,
+        25,
+        "LOCATION"
+      ]
+    ],
+    "text": "The train goes to Mathura tomorrow."
+  },
+  {
+    "entities": [
+      [
+        18,
+        24,
+        "LOCATION"
+      ]
+    ],
+    "text": "The train goes to Jaipur tomorrow."
+  },
+  {
+    "entities": [
+      [
+        18,
+        26,
+        "LOCATION"
+      ]
+    ],
+    "text": "The train goes to New Town tomorrow."
+  },
+  {
+    "entities": [
+      [
+        18,
+        24,
+        "LOCATION"
+      ]
+    ],
+    "text": "The train goes to Indore tomorrow."
+  },
+  {
+    "entities": [
+      [
+        18,
+        26,
+        "LOCATION"
+      ]
+    ],
+    "text": "The train goes to Dehradun tomorrow."
+  },
+  {
+    "entities": [
+      [
+        18,
+        27,
+        "LOCATION"
+      ]
+    ],
+    "text": "The train goes to Mount Abu tomorrow."
+  },
+  {
+    "entities": [
+      [
+        9,
+        18,
+        "PERSON"
+      ],
+      [
+        42,
+        48,
+        "LOCATION"
+      ]
+    ],
+    "text": "We found Ira Sethi outside the library in Jaipur."
+  },
+  {
+    "entities": [
+      [
+        9,
+        18,
+        "PERSON"
+      ],
+      [
+        42,
+        50,
+        "LOCATION"
+      ]
+    ],
+    "text": "We found Dev Menon outside the library in New Town."
+  },
+  {
+    "entities": [
+      [
+        9,
+        14,
+        "PERSON"
+      ],
+      [
+        38,
+        44,
+        "LOCATION"
+      ]
+    ],
+    "text": "We found Leela outside the library in Indore."
+  },
+  {
+    "entities": [
+      [
+        9,
+        23,
+        "PERSON"
+      ],
+      [
+        47,
+        55,
+        "LOCATION"
+      ]
+    ],
+    "text": "We found Aditi Kulkarni outside the library in Dehradun."
+  },
+  {
+    "entities": [
+      [
+        9,
+        13,
+        "PERSON"
+      ],
+      [
+        37,
+        46,
+        "LOCATION"
+      ]
+    ],
+    "text": "We found Tanu outside the library in Mount Abu."
+  },
+  {
+    "entities": [
+      [
+        9,
+        19,
+        "PERSON"
+      ],
+      [
+        43,
+        50,
+        "LOCATION"
+      ]
+    ],
+    "text": "We found Vinay Gill outside the library in Mathura."
+  },
+  {
+    "entities": [],
+    "text": "Show how Photosynthesis works."
+  },
+  {
+    "entities": [],
+    "text": "Describe the Law of Gravity."
+  },
+  {
+    "entities": [],
+    "text": "We learned about Light yesterday."
+  },
+  {
+    "entities": [],
+    "text": "My friend brought paper to school."
+  },
+  {
+    "entities": [],
+    "text": "The teacher revised Algebra on Thursday."
+  },
+  {
+    "entities": [],
+    "text": "What is the area of a Square?"
+  },
+  {
+    "entities": [],
+    "text": "The class discussed Heat and Temperature."
+  },
+  {
+    "entities": [],
+    "text": "Can you explain a Rainbow?"
+  }
+]

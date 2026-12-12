@@ -65,6 +65,8 @@ The starter, account and session examples are development checks, not real child
 
 ## Setup on another Windows laptop
 
+To run the full test suite or the Gretel evaluation, first [download the pinned Gretel test split](research/datasets/gretel/README.md#download-the-test-split). The classroom tutor and textbook demo work offline without that download.
+
 Install a supported Python version (the tested environment is Python 3.12.14). Open PowerShell in the extracted project folder:
 
 ```powershell

@@ -8,6 +8,8 @@ A local school learning workspace combining teacher-controlled policies, privacy
 
 On the configured laptop, double-click `OPEN_DEMO.cmd`, keep its window open and visit http://127.0.0.1:8017/ in Chrome or Edge. Fresh local account passwords are created in `backend/var/DEMO_LOGINS.txt` at first startup. Use `OPEN_OFFLINE_DEMO.cmd` when the demonstration must make no model calls. Setup on another computer is described in START_HERE; Python and installed dependencies are not bundled in the ZIP.
 
+To run the full test suite or the Gretel evaluation, first [download the pinned Gretel test split](research/datasets/gretel/README.md#download-the-test-split). The classroom tutor and textbook demo work offline without that download.
+
 ## Implemented
 
 - Regional masking for Aadhaar-shaped values, PAN, roll numbers and selected Hindi/Hinglish disclosures. The optional bundled English name and location tagger runs locally with `OPEN_HYBRID_DEMO.cmd`.

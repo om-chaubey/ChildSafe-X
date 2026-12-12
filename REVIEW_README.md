@@ -70,7 +70,7 @@ The proposed 240-family multilingual benchmark and B0/B1/full-system comparisons
 
 Use `presentation/ChildSafe-X_Reviewed_Presentation.pptx` for the college review. Its 14 slides retain the supplied college format and include speaker notes. The accompanying English guide contains the 13-minute script, emphasis points, suggested team handovers, demonstration steps and 18 viva answers. The reviewed deck clarifies the planned age profiles and next-stage scope. `research/ADVANCED_ROADMAP.md` describes proposed extensions; those features are not implemented in v0.2.
 
-The recorded environment is pinned in `backend/requirements-lock.txt`. Screenshots and the test summary are in `research/evidence`; individual diagnostic inputs and outputs are in `research/benchmark/demo-results.json`. All demonstration personal details are synthetic. Python and third-party dependencies are not bundled in this ZIP.
+The recorded environment is pinned in `backend/requirements-lock.txt`. The college submission included screenshots and a test summary. The public repository includes the original diagnostic inputs and outputs in `research/benchmark/demo-results.json`. All demonstration personal details are synthetic. Python and third-party dependencies are not bundled in this ZIP.
 
 ## Dataset kit added on 30 October
 

@@ -8,3 +8,6 @@ backend/var/
 *.db-wal
 *.db-shm
 DEMO_LOGINS.txt
+
+# Original third-party benchmark archives are retrieved from their pinned upstream source.
+research/datasets/gretel/*.parquet

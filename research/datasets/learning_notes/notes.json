@@ -1,0 +1,54 @@
+{
+  "purpose": "Project learning-note corpus, not model training data",
+  "review_status": "pending_human_review",
+  "notes": [
+    {
+      "id": "CSX-N01",
+      "topic": "photosynthesis",
+      "title": "Photosynthesis",
+      "text": "Plants use light energy to turn water and carbon dioxide into sugars. Oxygen is released. Chlorophyll helps leaves absorb light. Light energy supports the conversion of carbon dioxide and water into glucose, releasing oxygen. Chlorophyll in chloroplasts absorbs light; the stored chemical energy supports growth.",
+      "hint": "What two materials does a plant need, besides light, to make sugar?",
+      "source": "Project-authored learning note; AI-assisted, team review pending"
+    },
+    {
+      "id": "CSX-N02",
+      "topic": "fraction",
+      "title": "Fractions",
+      "text": "A fraction describes equal parts of a whole. In 3/4, the whole has four equal parts and we choose three. To add 1/4 and 2/4, keep the denominator and add the numerators: 3/4. Fractions represent ratios. For unlike denominators, rewrite both fractions with a common denominator. For example, 1/2 + 1/3 = 3/6 + 2/6 = 5/6.",
+      "hint": "What does the denominator tell you? Try drawing one whole divided into equal parts.",
+      "source": "Project-authored learning note; AI-assisted, team review pending"
+    },
+    {
+      "id": "CSX-N03",
+      "topic": "triangle",
+      "title": "Triangles",
+      "text": "A triangle is a closed shape with three straight sides and three angles. Its interior angles add to 180 degrees in ordinary flat geometry. In Euclidean geometry, a triangle has three sides and an interior-angle sum of 180 degrees. Its area is one-half times a chosen base times the perpendicular height.",
+      "hint": "Draw a triangle and label its three angles. What total should they have?",
+      "source": "Project-authored learning note; AI-assisted, team review pending"
+    },
+    {
+      "id": "CSX-N04",
+      "topic": "interest",
+      "title": "Simple interest",
+      "text": "Simple interest is calculated from an original amount, a rate and time. If the amount is 100 rupees and the yearly rate is 5%, one year of simple interest is 5 rupees. This is a maths example. For simple interest, I = P × r × t, using r as a decimal and matching the time unit to the rate. For P = 100, r = 0.05 and t = 2 years, I = 10. Compound interest uses a different calculation.",
+      "hint": "Identify the principal, rate and time. Convert the percent rate to a decimal before multiplying.",
+      "source": "Project-authored learning note; AI-assisted, team review pending"
+    },
+    {
+      "id": "CSX-N05",
+      "topic": "water cycle",
+      "title": "The water cycle",
+      "text": "Water evaporates into vapour, condenses into droplets in clouds, and returns as rain or snow. Water then collects or flows into rivers, lakes and oceans. Solar energy drives evaporation and transpiration. Cooling causes condensation; precipitation returns water to the surface. Infiltration, groundwater flow and runoff move it onward.",
+      "hint": "Put evaporation, condensation and precipitation in the order a water drop might experience them.",
+      "source": "Project-authored learning note; AI-assisted, team review pending"
+    },
+    {
+      "id": "CSX-N06",
+      "topic": "password",
+      "title": "Password safety",
+      "text": "Use a long, unique password and keep it private. Do not share it in a chat. Ask a trusted adult for help setting up account protection. Use unique passwords, a reputable password manager and multi-factor authentication where available. Never share passwords, recovery codes or one-time codes in chat.",
+      "hint": "Why can reusing the same password put more than one account at risk?",
+      "source": "Project-authored learning note; AI-assisted, team review pending"
+    }
+  ]
+}

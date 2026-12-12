@@ -1,0 +1,10 @@
+{
+  "source_file": "test.parquet",
+  "source_split": "test",
+  "source_total_rows": 5000,
+  "export_rows": 100,
+  "selection": "First N records in source order (a convenience sample).",
+  "source_sha256": "c89a6bffa838edb0f2fc6686bf35da4930944519ac97308b0b6e32298594b5b1",
+  "sample_sha256": "2897a38ec990466a680bc4f0e3080eaf7f4cb857c4610d39b3f9f6783048dcb6",
+  "data_changes": "All original field values retained. JSON keys are sorted for reproducible serialization."
+}

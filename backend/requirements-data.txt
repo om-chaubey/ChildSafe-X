@@ -1,0 +1,2 @@
+# Optional reader for the original Gretel Parquet data.
+pyarrow>=17,<24

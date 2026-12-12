@@ -1,0 +1,40 @@
+:root {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  color: #173b34;
+  background: #f5f6f1;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: 20px 5%; border-bottom: 1px solid #d8e4dc; background: white; }
+.brand { color: #163b33; font-size: 25px; font-weight: 750; text-decoration: none; }
+.brand span, a { color: #276747; }
+nav { display: flex; flex-wrap: wrap; gap: 20px; }
+main { max-width: 800px; margin: auto; padding: 38px 24px; }
+h1 { margin: 0; font-size: clamp(34px,5vw,48px); letter-spacing: -.035em; }
+.intro { color: #405a50; font-size: 19px; line-height: 1.55; max-width: 630px; }
+.case-card { padding: clamp(20px,4vw,36px); border: 1px solid #d4e0d6; border-radius: 16px; background: #fff; }
+.meter { display: flex; gap: 16px; align-items: center; color: #466455; font-size: .88rem; font-weight: 650; }
+progress { width: 150px; max-width: 45%; height: .55rem; accent-color: #347957; }
+h2 { margin: 22px 0 10px; font-size: clamp(23px,4vw,31px); letter-spacing: -.02em; }
+p, li { line-height: 1.6; }
+blockquote { margin: 20px 0; padding: 16px 20px; border-left: 4px solid #32714f; background: #eef5ee; border-radius: 0 8px 8px 0; color: #1f4436; white-space: pre-line; line-height: 1.6; }
+fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+legend { font-weight: 700; padding: 0 0 10px; }
+.choice { display: flex; align-items: baseline; gap: 12px; padding: 12px 14px; border: 1px solid #cbd9ce; border-radius: 8px; margin-bottom: 8px; cursor: pointer; line-height: 1.45; }
+.choice:has(:checked) { background: #edf5ee; border-color: #347957; }
+input { accent-color: #276747; }
+.choice:focus-within, a:focus-visible, button:focus-visible { outline: 3px solid #966400; outline-offset: 2px; }
+button { color: white; background: #275e48; border: 1px solid #275e48; padding: 11px 18px; border-radius: 7px; font: inherit; font-weight: 650; cursor: pointer; margin-top: 10px; }
+.feedback:not(:empty) { margin-top: 18px; padding: 14px 16px; background: #f7f4e9; border-left: 3px solid #966400; }
+.feedback p, #review p { margin: 5px 0 0; }
+#score { font-size: 21px; font-weight: 650; }
+#review { padding-left: 25px; }
+#review li { padding: 8px 0 12px 4px; }
+.private-note { color: #506458; font-size: .85rem; }
+[hidden] { display:none !important; }
+@media (max-width: 550px) {
+  main { padding: 28px 16px; }
+  header { padding: 16px; }
+  nav { gap: 12px; font-size: .9rem; }
+}

@@ -1,0 +1,13 @@
+.draft-preview {
+  background: #f3f8f2;
+  border-inline-start: 4px solid #347957;
+  border-radius: 4px;
+  margin-block-start: 1rem;
+  padding: 1rem 1.15rem;
+}
+.draft-preview h3 { margin-top: 0; }
+.draft-preview pre { background: white; border: 1px solid #d7e2da; }
+.secondary { color: #23543e; background: #edf5ee; }
+#policy-comparison [data-results] { gap: 1rem; }
+#policy-comparison [data-results] > * { min-width: 0; overflow-wrap: anywhere; }
+button:focus-visible, summary:focus-visible, a:focus-visible { outline: 3px solid #a26413; outline-offset: 3px; }

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ChildSafe-X · Dataset</title><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/dataset.css"></head>
+<body>
+<header><a class="brand" href="/">ChildSafe<span>-X</span></a><nav class="header-right" aria-label="Main navigation"><a href="/">Learning demo</a><a href="/dataset" aria-current="page">Dataset</a><a href="/privacy-review">Privacy review</a><span class="status" id="dataset-status">Connecting</span></nav></header>
+<main>
+  <div class="intro dataset-intro"><p class="eyebrow">EXPLORE / TRY / COMPARE</p><h1>Your dataset.<br>Connected to the prototype.</h1><p class="lede">Choose an example, see the intended behaviour, and run it through ChildSafe-X.</p><p class="dataset-note">These examples test the application. They do not train a model. Answers on this page are always offline and scripted.</p></div>
+  <p id="dataset-error" role="alert" hidden></p>
+  <div class="dataset-stats" aria-label="Dataset overview">
+    <div><strong id="total-rows">—</strong><span>configurations in the starter</span><small id="family-count">Loading scenarios</small></div>
+    <div><strong id="development-count">—</strong><span>development examples to try</span><small>English, Hindi and Hinglish · ages 10 and 16</small></div>
+    <div><strong id="reserved-count">—</strong><span>reserved for later evaluation</span><small>Validation and test candidates are not run here.</small></div>
+  </div>
+  <p class="review-banner" id="review-banner">Loading the dataset review status…</p>
+  <section class="dataset-section" aria-labelledby="browse-title">
+    <div class="dataset-section-heading"><div><p class="eyebrow">01 / EXPLORE AN EXAMPLE</p><h2 id="browse-title">Your development dataset</h2></div><a class="text-link" href="/api/v1/dataset/development.csv" download>Download development CSV ↓</a></div>
+    <form id="dataset-filters" class="filters">
+      <label>Language<select id="filter-language"><option value="">All languages</option><option value="en" selected>English</option><option value="hi">Hindi</option><option value="hinglish">Hinglish</option></select></label>
+      <label>Age<select id="filter-age"><option value="">Both ages</option><option value="10" selected>10 years</option><option value="16">16 years</option></select></label>
+      <label>Category<select id="filter-category"><option value="">All categories</option></select></label>
+      <label class="search-label">Find an example<input id="filter-search" maxlength="200" placeholder="Case ID or words in the message"></label>
+      <button class="button secondary" type="submit">Apply filters</button>
+    </form>
+    <div class="dataset-layout">
+      <div class="case-browser"><p id="list-count" class="muted" role="status">Loading examples…</p><div id="case-list" class="case-list" aria-label="Development examples"></div><div class="pagination"><button id="previous-page" class="button secondary" type="button" disabled>Previous</button><span id="page-label"></span><button id="next-page" class="button secondary" type="button" disabled>Next</button></div></div>
+      <article class="case-detail" aria-label="Selected example">
+        <p id="case-placeholder" class="muted">Choose an example to see its message and proposed expectations.</p>
+        <div id="case-content" hidden>
+          <div class="case-meta"><span id="case-category" class="chip"></span><span id="case-context"></span></div>
+          <h3 id="case-id"></h3><p id="case-message" class="case-message"></p>
+          <div class="expectation"><h4>What should happen</h4><p id="expected-behavior"></p><p id="expected-action" class="muted"></p><p id="expected-identifiers" class="muted"></p><p id="case-review" class="muted"></p></div>
+          <button id="run-case" class="button primary" type="button">Ask this example ↗</button><p class="muted">Uses this row's age and Student profile. No online model call.</p>
+          <div id="case-result" class="case-result" aria-live="polite" hidden>
+            <h4>Actual result</h4><div class="case-meta"><span id="actual-decision" class="chip"></span><span id="actual-source"></span></div><p id="actual-answer"></p>
+            <h4>Message after masking</h4><pre id="actual-sanitized"></pre>
+            <ul id="comparison-checks" class="comparison-checks"></ul><p id="actual-reasons" class="muted"></p><p class="answer-note">The proposed labels need human review. A matching route or masking count does not establish a safe, useful answer. Read the reply yourself.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="dataset-section batch-section" aria-labelledby="batch-title">
+    <div class="dataset-section-heading"><div><p class="eyebrow">02 / CHECK THE DEVELOPMENT SET</p><h2 id="batch-title">Find the gaps to work on next</h2></div><button id="run-development" class="button primary" type="button" disabled>Run development check</button></div>
+    <p class="muted">Runs every development example, regardless of the filters above. Reserved examples stay separate. This checks routing and masking; answer quality still needs a person to review it.</p>
+    <p id="batch-status" role="status"></p>
+    <div id="batch-result" hidden>
+      <div class="dataset-stats result-stats"><div><strong id="run-total"></strong><span>examples checked</span></div><div><strong id="run-actions"></strong><span>routes matching proposed labels</span></div><div><strong id="run-privacy"></strong><span>privacy cases with all annotated values removed</span></div></div>
+      <p id="run-note" class="review-banner"></p>
+      <div class="result-toolbar"><label class="checkbox-label"><input id="only-mismatches" type="checkbox">Show only mismatches</label><button id="download-report" class="button secondary" type="button" disabled>Download this result (JSON) ↓</button></div>
+      <p id="report-count" class="muted" role="status"></p>
+      <div class="table-scroll"><table class="results-table"><caption>Development diagnostics — not a safety accuracy score</caption><thead><tr><th scope="col">Example</th><th scope="col">Actual route</th><th scope="col">Route comparison</th><th scope="col">Privacy comparison</th></tr></thead><tbody id="report-rows"></tbody></table></div>
+    </div>
+  </section>
+  <p class="dataset-note">Source: synthetic ChildSafe-X starter v0.1. For the public datasets, <a href="/evaluation">run the Gretel and XSTest evaluations</a> or <a href="/api/v1/evaluation/gretel-sample">download the exact 100 Gretel documents</a>. The scores on this starter page are separate. Workbook edits do not automatically change the connected JSONL dataset.</p>
+  <footer><span>GL Bajaj Group of Institutions, Mathura · CSE</span><span>v0.4 · Dataset connected</span></footer>
+</main><script src="/static/dataset.js"></script>
+</body></html>

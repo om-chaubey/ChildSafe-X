@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Detective · ChildSafe-X</title>
+  <link rel="stylesheet" href="/static/challenge.css">
+  <script defer src="/static/challenge.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">ChildSafe<span>-X</span></a>
+    <nav aria-label="Project pages"><a href="/">School workspace</a><a href="/evaluation">Evaluation</a></nav>
+  </header>
+  <main>
+    <h1>Privacy Detective</h1>
+    <p class="intro">Can you protect a student's privacy and still answer their question? Try five fictional classroom cases.</p>
+    <noscript>Turn on JavaScript to play the challenge.</noscript>
+    <section id="game" class="case-card" hidden>
+      <div class="meter"><span id="round-label"></span><progress id="progress" max="5" value="0" aria-label="Cases answered"></progress></div>
+      <h2 id="case-title" tabindex="-1"></h2>
+      <p id="context"></p>
+      <blockquote id="student-message"></blockquote>
+      <form id="answer-form">
+        <fieldset id="answers"><legend>What should the tutor do?</legend><div id="options"></div></fieldset>
+        <button type="submit" id="check">Check my answer</button>
+      </form>
+      <div id="feedback" class="feedback" role="status" aria-live="polite" aria-atomic="true"></div>
+      <button type="button" id="advance" hidden>Next case</button>
+    </section>
+    <section id="results" class="case-card" hidden>
+      <h2 id="result-title" tabindex="-1">Challenge complete</h2>
+      <p id="score"></p>
+      <ol id="review"></ol>
+      <button type="button" id="replay">Play again</button>
+    </section>
+    <p class="private-note">This practice score stays in this tab and clears on refresh.</p>
+  </main>
+</body>
+</html>

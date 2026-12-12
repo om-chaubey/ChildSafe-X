@@ -1,0 +1,20 @@
+#textbook-teacher [data-current], #textbook-student [data-current] {
+  padding: .7rem 1rem;
+  background: #f2f6f0;
+  border-inline-start: 3px solid #347957;
+  overflow-wrap: anywhere;
+}
+#textbook-teacher form, #textbook-student form { margin: .75rem 0; }
+#textbook-teacher input[type=file]::file-selector-button {
+  color: #23543e;
+  border: 1px solid #a9beb0;
+  background: #edf5ee;
+  border-radius: .3rem;
+  padding: .4rem .65rem;
+  margin-inline-end: .65rem;
+}
+#textbook-student [data-answer] { margin-block-start: 1rem; overflow-wrap: anywhere; }
+#textbook-student [data-response] { white-space: pre-line; }
+.textbook-passage { margin: 1rem 0; padding: 1rem; border: 1px solid #d7e2da; border-radius: .55rem; }
+.textbook-passage h4 { margin: 0; font-size: 1rem; }
+.textbook-passage blockquote { margin: .6rem 0; line-height: 1.65; white-space: pre-line; }

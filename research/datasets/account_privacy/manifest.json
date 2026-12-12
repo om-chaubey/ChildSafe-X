@@ -1,0 +1,10 @@
+{
+  "version": "account-privacy-0.1",
+  "created_date": "2026-11-01",
+  "rows": 48,
+  "development_rows": 32,
+  "evaluation_replay_rows": 16,
+  "human_approved_rows": 0,
+  "sha256": "cb4d5af06adef0fd7a6e867695d04b3821a8b09968bfbdae238cf5caee7e9ce0",
+  "claim_boundary": "Same assistant authored data and detector. Evaluation replay is not an independent or blind holdout. All labels and translations need human review. All values are invented; no real banking records were used and no bank validity is claimed."
+}

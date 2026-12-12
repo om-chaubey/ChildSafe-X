@@ -6,6 +6,23 @@ The benchmark uses the local privacy rules with optional name recognition disabl
 
 The 100 documents contain 441 annotated occurrences. The v1.3 rules fully covered 43, partly covered 8 and missed 390. Of the 52 spans predicted by the rules, 42 matched both annotated boundaries. These English synthetic documents cover multiple industries. The results apply to this fixed sample.
 
+## Download the test split
+
+The repository includes the 100-document JSONL sample used in the evaluation. The scorer also checks the SHA-256 of the original test split. Before running the Gretel evaluation or the full test suite, run the following in PowerShell from the repository root. It downloads the pinned upstream file once. Subsequent runs work offline.
+
+```powershell
+$datasetDir = 'research/datasets'
+$manifest = Get-Content "$datasetDir/public-source-manifest.json" -Raw | ConvertFrom-Json
+$split = $manifest.public_sources | Where-Object { $_.file -eq 'gretel/test.parquet' }
+$destination = Join-Path $datasetDir $split.file
+Invoke-WebRequest -Uri $split.url -OutFile $destination -ErrorAction Stop
+if ((Get-FileHash -LiteralPath $destination -Algorithm SHA256).Hash -ne $split.sha256) {
+    throw 'Downloaded file does not match the recorded Gretel test split.'
+}
+```
+
+The upstream manifest lists the train and validation splits for reproducing older experiments. The classroom tutor, textbook demo and 100-document evaluation do not use those two splits.
+
 ## Reproduce the evidence
 
 After setting up the project, open PowerShell in the `backend` folder. Run the following command to score the checked-in JSONL and write the full report to `research/datasets/results/v13-offline-evaluation.json`.

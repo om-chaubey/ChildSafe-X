@@ -1,0 +1,10 @@
+backend/var/
+.env
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+DEMO_LOGINS.txt
